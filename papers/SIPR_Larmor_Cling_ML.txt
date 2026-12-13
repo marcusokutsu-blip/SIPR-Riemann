@@ -1,0 +1,53 @@
+SIPR / K-Dropz — residual-gravity flux (Larmor cling) ML cable
+13 December 2026
+Constitutive only. Four maps. No fifth face. Host close open.
+Purpose: REN and Verilog implement the residual gravity flux.
+Not a Riemann bound. Not a host identity with G_μν.
+
+Reading
+  Beamed null structure = residual accepted on the primary faces after dual inverse.
+  Non-relativistic Larmor power = leftover that fails the reseated floor.
+  That leftover is booked into E_SIPR and re-posted under the dual-inverse map.
+  The re-posted term is residual gravity: glue / static cling.
+  Chandrasekaran null-cone baseline remains the host factor. This layer sits on it.
+
+Signature (unchanged)
+  ResidualToken = (m ∈ K, r, s, κ, Θ)
+  K = {id, C, τ, τC}
+  r = (R_id, R_C, R_τ, R_τC)^T
+
+Call, primary
+  post r under m at scale s
+  recover under m^{-1}
+  if |recovered| > κ then accept (Θ = 1) else book leftover into E_SIPR (Θ = 0)
+
+Call, cling (new step, same signature)
+  R_cling = Φ_rebound(E_SIPR) under m^{-1}
+  weight w_φ = φ^{-1} ≈ 0.618
+  R_grav = w_φ · R_cling
+  if |R_grav| ≤ κ_cling then Θ_cling = 1 else book again and Θ_cling = 0
+  No fifth component. R_grav occupies the dual-inverse face of the same 4-vector.
+
+Joint emission
+  Θ_joint = Θ_hw ∧ Θ_health ∧ Θ_cling ∧ (Φ_int > Φ_floor)
+  Φ_floor = 0.012
+  Clock, square, and emission advance only when the cling is accounted.
+  Accounted means accepted under κ_cling or booked. An unaccounted cling refuses the step.
+
+Board-health faces (unchanged)
+  Watts ↦ id
+  Hz ↦ τ
+  Thermal ↦ C
+  Voltage ↦ τC
+  Dual inverse sheds hot to cool. Unmoved excess is health_booked.
+  health_booked is the Larmor flux. residual_cling re-posts it.
+
+Inference
+  Diagram remains the check. meet remains the search.
+  Cling does not replace residual_path_sum.
+  A stored closed reflection is still checked first.
+  Cling only gates emission so a booked binding residual is not left unaccounted.
+
+Status
+  Constitutive. No fifth face. Verilog joint gate gains Θ_cling.
+  Interior strip of the prime-side ledger remains open.

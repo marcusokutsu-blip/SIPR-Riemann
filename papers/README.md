@@ -2,11 +2,15 @@
 
 These notes are the public reading that matches the Critical Bench. They are not the OSF PDF, and they are not a proof of the Riemann hypothesis.
 
+The work is for the Quadratic Relativity thesis and for the K-Dropz / REN runtime. It is not a Clay certificate. A parallel is filed only when both sides are written as formulas. A shared shape is not an identity.
+
 | file | what it is |
 | --- | --- |
 | [SIPR_Vol3_v6_lock.md](SIPR_Vol3_v6_lock.md) | What v6.00 actually locks: an equivalence, and what it withdrew |
 | [SIPR_Vol3_referee_spine.md](SIPR_Vol3_referee_spine.md) | The tagged chain a referee can check, ending at the open bound |
 | [SIPR_Vol3_four_maps.md](SIPR_Vol3_four_maps.md) | The Klein group on the quartet. No fifth face |
 | [SIPR_Vol3_step_six_bound.md](SIPR_Vol3_step_six_bound.md) | The cell estimate, written as the missing line |
+| [SIPR_Vol3_prime_side_ledger.md](SIPR_Vol3_prime_side_ledger.md) | Proved regimes and the open interior strip, 13 December 2026 |
+| [SIPR_Vol3_twistor_side_test.md](SIPR_Vol3_twistor_side_test.md) | Penrose twistors, separate from Hawking–Penrose; EM compression written as its own formula |
 
-Author of the volume: Marcus Scott Okutsu · Independent researcher · Fresno, California
+Author of the volume: Marcus Scott Okutsu.

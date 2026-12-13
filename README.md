@@ -1,12 +1,17 @@
-# SIPR Volume 3 — Riemann Hypothesis
+# SIPR — Riemann ledger for Quadratic Relativity and K-Dropz
 
-Desk copies of the v6.00 Riemann ledger and the equations the Critical Bench recomputes.
+Desk copies of the v6.00 Riemann ledger, the prime-side estimate, and the equations the Critical Bench recomputes.
 
-SIPR (Scale-Invariant Phase Rebound) is the constitutive mechanism of Quadratic Relativity. Volume 3 records the equivalence lock and the open step-six bound that remains for peer review. This repository does not contain a proof of the Riemann hypothesis. Theorem 20 of v6.00 is an equivalence. The step-six bound is written out and left open.
+This repository is not a Clay certificate and does not contain a proof of the Riemann hypothesis. Theorem 20 of v6.00 is an equivalence. The interior strip \(0<w<1/2\) at every height, on the discrete prime-error term, remains open. Four restricted regimes are closed and named in the prime-side ledger.
+
+The work is for the Quadratic Relativity thesis and for the K-Dropz / REN runtime. A parallel is filed only when both sides are written as formulas. A shared shape is not an identity. No ad hoc closure.
 
 ## Papers
 
 See [papers/README.md](papers/README.md).
+
+- [Prime-side ledger](papers/SIPR_Vol3_prime_side_ledger.md) — proved regimes and the open line (13 December 2026).
+- [Twistor side test](papers/SIPR_Vol3_twistor_side_test.md) — Penrose twistors, kept separate from the Hawking–Penrose theorems; accelerated electromagnetic compression written as its own formula, not as a bound on the prime sum.
 
 ## Equations
 

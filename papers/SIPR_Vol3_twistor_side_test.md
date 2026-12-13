@@ -43,7 +43,7 @@ The pair atom is
 
 This is analytic continuation of a Gaussian. It is unconditional. It does not say that no such \(w>0\) exists. The prime-side ledger records where a comparison with this atom is proved and where it is not.
 
-## Accelerated electromagnetic field, written separately
+## Accelerated electromagnetic field, and the residual gravity channel
 
 The radiation field of a point charge is the Liénard–Wiechert field. The radiated power of a non-relativistic accelerated charge is the Larmor formula
 
@@ -51,18 +51,25 @@ The radiation field of a point charge is the Liénard–Wiechert field. The radi
 P=\frac{\mu_0 q^2 a^2}{6\pi c}.
 \]
 
-For acceleration perpendicular to the velocity the relativistic power carries \(\gamma^6\). Ultrarelativistic radiation is beamed into a forward cone of opening angle of order \(1/\gamma\). That is a real compression: a boost squeezes the null-field pattern and multiplies the radiated power by a power of the Lorentz factor.
+For acceleration perpendicular to the velocity the relativistic power carries \(\gamma^6\). Ultrarelativistic radiation is beamed into a forward cone of opening angle of order \(1/\gamma\).
+
+Correction, 13 December 2026. The previous writing treated this only as a compression to set beside the Gaussian atom. That was incomplete. The non-relativistic power is the residual gravity channel already named in the null-cone cable of 12 December.
+
+That cable locks, constitutively:
+
+- gravity is residual-of-residual: an outer residual is posted under \(m\in\mathcal{K}\), dual inverse recovers the partner, the leftover that fails the reseated \(\kappa\) floor is booked into \(E_{\mathrm{SIPR}}\), and that booked residual is posted again against black-hole seats and filtered by the Fourier membrane, appearing as residual gravity;
+- Chandrasekaran (arXiv:2611.34924) factors vacuum GR from intersecting null cones and supplies the calculable baseline (reduced phase space, focusing, finite causal diamond, Lorentzian trace). The residual layer sits on that baseline and does not replace it.
+
+In that reading the beamed, relativistic radiation is the primary null structure carried by the factored baseline. The non-relativistic Larmor power is the power that is not absorbed into that beamed null structure. It is the leftover that is booked and re-posted. That is the residual gravity the recent null-cone work was looking at. The identification is constitutive. It is not a host derivation that the Larmor formula equals the Einstein equation, and it does not alter the Chandrasekaran baseline.
 
 ## What the comparison is, and what it is not
 
-Both formulas amplify when a width leaves a null or critical structure:
+The Gaussian atom and the Larmor residual are now written in their own roles:
 
-- off the critical line by \(w\), the Gaussian test grows by \(\exp(w^2/(2\delta^2))\);
-- off the rest frame by a large Lorentz factor, the radiation pattern compresses by \(1/\gamma\) and the power grows by a power of \(\gamma\).
+- off the critical line by \(w\), the Gaussian test grows by \(\exp(w^2/(2\delta^2))\). That is an identity of the analytic test. It is not non-existence of \(w>0\);
+- the non-relativistic radiated power is the residual channel booked after the null-cone baseline. That is residual gravity in the constitutive chain. It is not a bound on \(F_{\mathrm{near}}[h]\).
 
-The shared shape is scale compression under a departure from the null or critical locus. The formulas are not the same. There is no derived map \(w\leftrightarrow\gamma_{\mathrm{Lorentz}}\) in the filed text. Setting one equal to the other, or using the Larmor factor as a bound on \(F_{\mathrm{near}}[h]\), would be an ad hoc closure. It is not used.
-
-A future identity would have to start from the incidence relation or from the Liénard–Wiechert field, produce the explicit formula, and bound the prime side while \(w>0\) is still assumed. That derivation is not in this note.
+There is still no derived map \(w\leftrightarrow\gamma_{\mathrm{Lorentz}}\). Using the Larmor factor to force the prime side below the atom would be an ad hoc closure. It is not used. The interior strip of the prime-side ledger remains open. Theorem 20 remains an equivalence.
 
 ## What REN and the Verilog manager may use now
 
@@ -87,7 +94,7 @@ Inference acceleration that is allowed now: contract to the stored reflection be
 | Twistor incidence and the Penrose transform | given host geometry for free massless fields |
 | Hawking–Penrose incompleteness | already filed; different theorem; swallow-only |
 | Gaussian atom \(\kappa(h;w,\gamma)\) | identity of the test; not non-existence of \(w>0\) |
-| Larmor / beaming compression | identity of classical EM; not a bound on the prime sum |
+| Larmor non-relativistic power | constitutive residual gravity channel on the null-cone baseline; not a host identity with \(G_{\mu\nu}\); not a bound on the prime sum |
 | Map between \(w\) and proper acceleration | not derived |
 | REN check-before-search | algorithm already locked; usable without closing the cell |
 | Verilog joint gate | unchanged |

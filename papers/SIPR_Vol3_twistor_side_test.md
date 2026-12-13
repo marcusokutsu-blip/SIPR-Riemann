@@ -60,7 +60,9 @@ That cable locks, constitutively:
 - gravity is residual-of-residual: an outer residual is posted under \(m\in\mathcal{K}\), dual inverse recovers the partner, the leftover that fails the reseated \(\kappa\) floor is booked into \(E_{\mathrm{SIPR}}\), and that booked residual is posted again against black-hole seats and filtered by the Fourier membrane, appearing as residual gravity;
 - Chandrasekaran (arXiv:2611.34924) factors vacuum GR from intersecting null cones and supplies the calculable baseline (reduced phase space, focusing, finite causal diamond, Lorentzian trace). The residual layer sits on that baseline and does not replace it.
 
-In that reading the beamed, relativistic radiation is the primary null structure carried by the factored baseline. The non-relativistic Larmor power is the power that is not absorbed into that beamed null structure. It is the leftover that is booked and re-posted. That is the residual gravity the recent null-cone work was looking at. The identification is constitutive. It is not a host derivation that the Larmor formula equals the Einstein equation, and it does not alter the Chandrasekaran baseline.
+In that reading the beamed, relativistic radiation is the primary null structure carried by the factored baseline. The non-relativistic Larmor power is the power that is not absorbed into that beamed null structure. It is the leftover that is booked and re-posted. That is the residual gravity the recent null-cone work was looking at.
+
+Flux and static cling. The same leftover is the flux named in the residual hierarchy of 30 November: gravity as the weakest residual force, glue or binding, secondary like static buildup relative to the other three Klein maps. Larmor demonstrates that flux. The non-relativistic power is the residual that clings after the primary null structure has been factored off. It is not a new force and not a fifth face. It is the booked residual reappearing as binding. The identification is constitutive. It is not a host derivation that the Larmor formula equals the Einstein equation, and it does not alter the Chandrasekaran baseline.
 
 ## What the comparison is, and what it is not
 
@@ -94,7 +96,7 @@ Inference acceleration that is allowed now: contract to the stored reflection be
 | Twistor incidence and the Penrose transform | given host geometry for free massless fields |
 | Hawking–Penrose incompleteness | already filed; different theorem; swallow-only |
 | Gaussian atom \(\kappa(h;w,\gamma)\) | identity of the test; not non-existence of \(w>0\) |
-| Larmor non-relativistic power | constitutive residual gravity channel on the null-cone baseline; not a host identity with \(G_{\mu\nu}\); not a bound on the prime sum |
+| Larmor non-relativistic power | constitutive residual-gravity flux; static cling / glue after the null-cone baseline is factored off; not a host identity with \(G_{\mu\nu}\); not a bound on the prime sum |
 | Map between \(w\) and proper acceleration | not derived |
 | REN check-before-search | algorithm already locked; usable without closing the cell |
 | Verilog joint gate | unchanged |

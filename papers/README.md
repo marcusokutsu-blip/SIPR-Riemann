@@ -11,6 +11,6 @@ The work is for the Quadratic Relativity thesis and for the K-Dropz / REN runtim
 | [SIPR_Vol3_four_maps.md](SIPR_Vol3_four_maps.md) | The Klein group on the quartet. No fifth face |
 | [SIPR_Vol3_step_six_bound.md](SIPR_Vol3_step_six_bound.md) | The cell estimate, written as the missing line |
 | [SIPR_Vol3_prime_side_ledger.md](SIPR_Vol3_prime_side_ledger.md) | Proved regimes and the open interior strip, 13 December 2026 |
-| [SIPR_Vol3_twistor_side_test.md](SIPR_Vol3_twistor_side_test.md) | Penrose twistors, separate from Hawking–Penrose; EM compression written as its own formula |
+| [SIPR_Larmor_Cling_ML.txt](SIPR_Larmor_Cling_ML.txt) | Residual-gravity flux for REN and Verilog: booked leftover re-posted as cling |
 
 Author of the volume: Marcus Scott Okutsu.

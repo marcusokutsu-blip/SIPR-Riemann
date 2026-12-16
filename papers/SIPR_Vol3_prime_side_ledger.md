@@ -152,3 +152,55 @@ In each case the cycle count across the envelope stays large, so the smooth phas
 ## Status after the two checks
 
 The cell identity is an equality with every piece named. The four regime closures stand. The interior strip \(0<w<1/2\) at every \(\gamma\), on the discrete error, while \(w>0\) is allowed, remains open. Closing it requires a positivity structure on this kernel, or a zero-density/real-part bound near \(\gamma\), or an explicit cancellation among nearby zeros. None of these follows from regrouping the prime side, the smooth term, or the mean square. Theorem 20 of v6.00 remains an equivalence.
+
+## Pinned cell pieces (15 December 2026)
+
+The next lemma uses the names already fixed in [step six](SIPR_Vol3_step_six_bound.md). They are not the three scaling regimes of a later audit.
+
+- \(F_{\mathrm{near}}[h]\) is the prime sum inside the Fourier window of \(h\). The window is the Gaussian support, still appreciable out to \(n\approx\exp(3/\delta)\). It is not a hard truncation \(\lvert u-u_0\rvert\le\Delta\). A sum stopped at \(\log n\le c/\delta\) is regime (ii) above. It does not cover the saddle.
+- \(L[h]\) is the on-line zero sum against \(h\), minus the smooth clock on that cell. It is not the archimedean \(\Gamma\)-factor. The smooth main term is already closed on its own line, and it is \(o(A(w))\) for \(\gamma>1/2\).
+- \(\tau[h]\) is the remainder after those two. When the cutoff sits many widths past the Gaussian peak, \(\lvert\tau[h]\rvert\) is on the scale of \(E_*(T)=\delta\exp(-1/(8\delta^2))\). It is not the discrete error \(E(x)=\psi(x)-x\).
+
+The cell identity, up to the normalization fixed in the volume, is
+
+\[
+A(w)=F_{\mathrm{near}}[h]+L[h]+\tau[h].
+\]
+
+The open inequality is
+
+\[
+\lvert F_{\mathrm{near}}[h]+L[h]\rvert
+=o\bigl(\delta^{-1}\exp(w^2/(2\delta^2))\bigr)
+\quad\text{as }T\to\infty,
+\]
+
+for every height, with \(0<w<1/2\) still allowed, and with no zero used inside the tail.
+
+### Width
+
+In the cell, \(\delta\) is not free. Step six sets
+
+\[
+\delta=\frac{2\pi}{\log(T/2\pi)}.
+\]
+
+The envelope comparison of [the upper bound](SIPR_Vol3_upper_bound.md) then lets \(\delta\to 0^+\) at fixed \(w\). Coupling \(\delta\) to \(\gamma\) is the separate check already written above. It moves the saddle. It does not remove the zeros from \(E(x)\).
+
+### Majorant constant
+
+The triangle bound on \(F_{\mathrm{near}}[h]\), from \(\psi(x)\le Cx\) and integration by parts, is
+
+\[
+M(\delta)=\delta^{-1}\exp\bigl(1/(8\delta^2)\bigr).
+\]
+
+The saddle sits at \(u=1/(2\delta^2)\). The exponent on the majorant is \(1/8\), not \(1/2\). The ratio against the atom is
+
+\[
+\frac{M(\delta)}{A(w)}=\exp\Bigl(\frac{1-4w^2}{8\delta^2}\Bigr).
+\]
+
+For \(0<w<1/2\) this is greater than 1. A bound that keeps an uncancelled \(\exp(c/\delta^2)\) with \(c>w^2/2\) is looser than the atom. Replacing \(\cos(\gamma\log n)\) by 1 is how that leftover is produced. Phase cancellation is required, and it is not supplied by the absolute majorant.
+
+This section pins the names. It does not prove the inequality.

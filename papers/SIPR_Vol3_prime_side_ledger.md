@@ -204,3 +204,52 @@ The saddle sits at \(u=1/(2\delta^2)\). The exponent on the majorant is \(1/8\),
 For \(0<w<1/2\) this is greater than 1. A bound that keeps an uncancelled \(\exp(c/\delta^2)\) with \(c>w^2/2\) is looser than the atom. Replacing \(\cos(\gamma\log n)\) by 1 is how that leftover is produced. Phase cancellation is required, and it is not supplied by the absolute majorant.
 
 This section pins the names. It does not prove the inequality.
+
+## Open line gap (15 December 2026)
+
+Fixed width \(w\in(0,1/2)\), then \(T\to\infty\). Not uniform down to \(w=0\). Not a close.
+
+Setup. \(\delta=2\pi/\log(T/2\pi)\), so \(T\to\infty\) is \(\delta\to 0^+\). The kernel is
+
+\[
+h(t)=\frac{1}{\delta\sqrt{2\pi}}\exp\Bigl(-\frac{(t-\gamma)^2}{2\delta^2}\Bigr),\qquad
+h(\gamma)=\frac{1}{\delta\sqrt{2\pi}}.
+\]
+
+The prime-side weight, across the Gaussian support out to \(n\approx\exp(3/\delta)\), is
+
+\[
+\Lambda(n)\,n^{-1/2}\,n^{-i\gamma}\exp\bigl(-\tfrac12\delta^2(\log n)^2\bigr).
+\]
+
+That support is not the truncated regime \(\log n\le c/\delta\).
+
+Atom against the triangle. The off-line pair is
+
+\[
+A(w)=2h(\gamma)\exp\bigl(w^2/(2\delta^2)\bigr)
+=\frac{2}{\delta\sqrt{2\pi}}\exp\bigl(w^2/(2\delta^2)\bigr).
+\]
+
+Dropping \(n^{-i\gamma}\) and summing the envelope gives \(M(\delta)=\delta^{-1}\exp(1/(8\delta^2))\). Against the target scale,
+
+\[
+\frac{M(\delta)}{\delta^{-1}\exp(w^2/(2\delta^2))}
+=\exp\Bigl(\frac{1-4w^2}{8\delta^2}\Bigr)>1
+\quad\text{for }0<w<1/2.
+\]
+
+The constant \(2/\sqrt{2\pi}\) in \(A(w)\) does not change the exponent.
+
+Unproved step. For each fixed \(w\in(0,1/2)\), as \(T\to\infty\), at every height \(\gamma\), with a zero of that width still allowed and with no zero used in the tail:
+
+\[
+\bigl|F_{\mathrm{near}}[h]+L[h]\bigr|
+=o\Bigl(\delta^{-1}\exp\bigl(w^2/(2\delta^2)\bigr)\Bigr).
+\]
+
+What would have to supply it is oscillatory cancellation inside \(F_{\mathrm{near}}[h]\), or a pairing of that sum with \(L[h]\) (on-line zeros against \(h\), minus the smooth clock on the cell). Neither is written.
+
+What does not supply it. The closed five-cycle \(\sum D\equiv 0\), the duplex cancellation \(\lVert W_{--}\rVert_F=0\), the continuous face sum \(H_{\mathrm{left}}(T)+H_{\mathrm{right}}(T)=0\), the weight \(w_\varphi\approx 0.618\), the WEP laboratory envelope, the NTK floor on held tokens, and a coupling \(\delta=\delta(\gamma)\). The 21 November first-moment evaluation used a compact seat. v6.00 marked that seat inadmissible. It is not restored here.
+
+The four regime closures stand. Theorem 20 of v6.00 remains an equivalence. This entry names the gap. It does not close it.

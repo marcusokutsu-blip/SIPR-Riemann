@@ -58,4 +58,12 @@ A sum stopped at a fixed X is an upper bound on the prime side only when exp(3/Î
 
 ## Status
 
-Open. Theorem 20 would transport a proved bound to P â‰¡ 0. The bound is not proved.
+The absolute envelope is no longer an unnamed gap. [The upper bound](SIPR_Vol3_upper_bound.md) gives
+
+\[
+\frac{M(\delta)}{A(w)}=\exp\Bigl(\frac{1-4w^2}{8\delta^2}\Bigr).
+\]
+
+It sits under the atom for every \(\delta>0\) precisely when \(w>1/2\). That seats the outer strip. It refuses \(0\le w<1/2\).
+
+The signed certificate \(|S_{\le X}|+T_{>X}\), with the saddle inside \(X\) and with no zero used in the tail, is still the missing line for the interior. A prefix quieter than the atom is not that line. Theorem 20 would transport a proved interior bound to \(P\equiv 0\). That bound is not proved.

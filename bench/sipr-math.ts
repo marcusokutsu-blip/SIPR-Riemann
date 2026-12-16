@@ -138,6 +138,49 @@ export function farTail(T: number): number {
   return d * Math.exp(-1 / (8 * d * d));
 }
 
+/**
+ * Absolute envelope, Lemma 1, in the bench normalization.
+ * Same prefactor as the on-line appearance 2h(γ), times exp(1/(8δ²)).
+ * Not the far-tail display envelope above.
+ */
+export function majorantScale(T: number): number {
+  const d = deltaT(T);
+  if (!(d > 0)) return Number.POSITIVE_INFINITY;
+  return twoH(T) * Math.exp(1 / (8 * d * d));
+}
+
+/** Lemma 2. M/A = exp((1−4w²)/(8δ²)). */
+export function majorantRatio(w: number, T: number): number {
+  const d = deltaT(T);
+  return Math.exp((1 - 4 * w * w) / (8 * d * d));
+}
+
+/** True exactly when that ratio is strictly below 1. */
+export function envelopeUnderAtom(w: number): boolean {
+  return w > 0.5;
+}
+
+/** Γ = 2ρ − 1. The map τ sends Γ to −Γ and keeps the width. */
+export type SmithFace = {
+  gammaRe: number;
+  gammaIm: number;
+  partnerRe: number;
+  partnerIm: number;
+  width: number;
+};
+
+export function smithFace(sigma: number, gamma: number): SmithFace {
+  const gammaRe = 2 * sigma - 1;
+  const gammaIm = 2 * gamma;
+  return {
+    gammaRe,
+    gammaIm,
+    partnerRe: -gammaRe,
+    partnerIm: -gammaIm,
+    width: Math.abs(gammaRe) / 2,
+  };
+}
+
 /** n at which the Gaussian Fourier factor exp(−δ² (log n)² / 2) has fallen by e^{−9/2}. */
 export function fourierReach(T: number): number {
   return Math.exp(3 / deltaT(T));
@@ -195,6 +238,10 @@ export type BoundReport = {
   displacement: number;
   atomLower: number;
   farTail: number;
+  majorant: number;
+  /** M/A. Under the atom exactly when this is < 1, i.e. w > 1/2. */
+  majorantRatio: number;
+  envelopeUnderAtom: boolean;
   primePartial: number;
   primeLimit: number;
   reach: number;
@@ -212,6 +259,9 @@ export function boundReport(w: number, T: number, primeLimit = 4000): BoundRepor
     displacement: displacement(w, T),
     atomLower: atomLower(w, T),
     farTail: farTail(T),
+    majorant: majorantScale(T),
+    majorantRatio: majorantRatio(w, T),
+    envelopeUnderAtom: envelopeUnderAtom(w),
     primePartial: primeSidePartial(T, primeLimit),
     primeLimit,
     reach,

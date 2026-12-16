@@ -73,6 +73,12 @@ while w > 0 is still assumed. The explicit formula balances the prime side again
 
 A truncated prime sum Σ_{n ≤ X} (Λ(n)/√n) exp(−δ² (log n)² / 2) is a partial look at F_near. It is an upper bound only when the Fourier reach exp(3/δ) sits inside X. At large T, δ is small and the reach is far past any practical X. The Critical Bench draws this comparison and marks the bound open.
 
+The envelope that can be named without a zero is now a formula. [The upper bound](SIPR_Vol3_upper_bound.md), Lemma 2:
+
+> M(δ) / A(w) = exp( (1 − 4w²) / (8δ²) ).
+
+Under the atom for every δ > 0 precisely when w > 1/2. The interior ratio tends to infinity. The Smith point Γ = 2ρ − 1 keeps that width, and the electromagnetic ceiling is not this ratio. The signed tail through the saddle is still not a theorem.
+
 ## 7. EQ. What remains
 
 Theorem 20. If the bound in step 6 were a theorem for every admissible cell, the equivalence would carry it to P ≡ 0 and to Bombieri’s sentence. It is not a theorem in the text. Four on-line states (spike, ripple, rest, equilibrium) do not exclude an off-line zero by being listed. v6.00 withdrew that exclusion.

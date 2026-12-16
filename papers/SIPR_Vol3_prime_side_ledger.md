@@ -123,6 +123,14 @@ The prime-side bound is closed below \(A(w)\) unconditionally on (i) \(w>1/2\) f
 
 Theorem 20 of v6.00 remains an equivalence. These regimes do not close it.
 
+The comparison that separates them is one identity, written on 15 December 2026 in [the upper bound](SIPR_Vol3_upper_bound.md):
+
+\[
+\frac{M(\delta)}{A(w)}=\exp\Bigl(\frac{1-4w^2}{8\delta^2}\Bigr).
+\]
+
+\(M\) is under \(A\) for every \(\delta>0\) if and only if \(w>1/2\). The Smith point \(\Gamma=2\rho-1\) preserves \(w\), so it preserves the cell. It is not a tighter tail. The signed error through the saddle stays open.
+
 ## Check 1 — sign and structure of \(W[h]\) (added 13 December 2026)
 
 Classical Weil positivity constructs a non-negative functional by evaluating on a convolution square \(\Phi=f*\tilde f\), which forces a sum of squares on the zero side. A single shifted Gaussian \(\hat h(\xi)=\exp(-\frac12\delta^2\xi^2)\) seated at height \(\gamma\) is a point test, not that square.

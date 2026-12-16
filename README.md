@@ -11,6 +11,7 @@ The work is for the Quadratic Relativity thesis and for the K-Dropz / REN runtim
 See [papers/README.md](papers/README.md).
 
 - [Prime-side ledger](papers/SIPR_Vol3_prime_side_ledger.md) — proved regimes and the open line (13 December 2026).
+- [Upper bound](papers/SIPR_Vol3_upper_bound.md) — the envelope ratio \(\exp((1-4w^2)/(8\delta^2))\). It seats \(w>1/2\). It does not seat the interior strip (15 December 2026).
 - [Twistor side test](papers/SIPR_Vol3_twistor_side_test.md) — Penrose twistors, kept separate from the Hawking–Penrose theorems; accelerated electromagnetic compression written as its own formula, not as a bound on the prime sum.
 
 ## Equations

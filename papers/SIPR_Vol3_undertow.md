@@ -82,14 +82,32 @@ Closed as surface estimates, not as \(U\equiv 0\):
 | smooth \(\psi(x)=x\), \(\gamma>1/2\) | the clock, with no zero used |
 | mean square on \([T,2T]\) | a typical height, not every height |
 
-The signed prime error through the saddle, at one prescribed height, for \(0<w<1/2\), is the undertow under the calm top. It is the open line of the prime-side ledger. The Korobov–Vinogradov majorant of \(E(x)\) is larger than the atom there. Using the zeros inside \(E(x)\) to cancel it is circular with \(U\equiv 0\).
+## Two residuals
 
-The electromagnetic ceiling and the Larmor cling are the static hold of a face. They are not \(U(T)\), and they are not a bound on \(F_{\mathrm{near}}\).
+The first residual is the sound. It is the surface after the clock is taken off:
+
+\[
+R^{(1)}=S_{\mathrm{line}}.
+\]
+
+The notes sit off the mean fret. That shift is \(Y\) along the line. \(R^{(1)}\) is not what the lock sets to zero. A flat coast would be a different sentence, and it is not Bombieri’s.
+
+The partner of \(R^{(1)}\) is the recovery under \(\tau\), the note read at \(-\Gamma\). On the line the quartet collapses and the partner comes back. Off the line the faces separate by \(2w\) and the partner does not come back as the same standing wave. The residual of the residual is that unrecovered part:
+
+\[
+R^{(2)}=S_{\mathrm{full}}-S_{\mathrm{line}}=U=2P.
+\]
+
+On a surface note the algebra already gives \(R^{(2)}=0\), because \(\Delta(0)=0\). For this Gaussian and \(w>0\), \(\Delta(w)>0\), so \(R^{(2)}\) is the atom. Theorem 20 is that equivalence: the lock is \(R^{(2)}\equiv 0\), and \(R^{(2)}\equiv 0\) is the same sentence as \(U\equiv 0\), \(W[h]=0\), \(P\equiv 0\), and Bombieri. The second residual shows the equivalence and shows the term to set to zero. It is not the sound, and it is not a bound that asks \(F_{\mathrm{near}}\) to be small.
+
+Step 6 in the spine aims a little-o at \(F_{\mathrm{near}}+L\). That sum still contains the sound. Flattening it is not the lock. The quantity the equivalence isolates is \(R^{(2)}\).
+
+The electromagnetic ceiling and the Larmor cling are this second residual read as a static hold. They name \(R^{(2)}\). They do not set it to zero.
 
 ## Status
 
 \[
-N=N_{\mathrm{sm}}+S_{\mathrm{line}}+U
+N=N_{\mathrm{sm}}+R^{(1)}+R^{(2)},\qquad R^{(1)}=S_{\mathrm{line}},\qquad R^{(2)}=U.
 \]
 
-is the equation. The first two terms are the calm top. The third is the current. Theorem 20 is the lock between \(U\equiv 0\) and Bombieri’s sentence. This note does not close that lock. Clay remains for peer review.
+The coastline keeps \(R^{(1)}\). The lock is \(R^{(2)}\equiv 0\). Theorem 20 is that lock. This note does not set the second residual to zero. Clay remains for peer review.

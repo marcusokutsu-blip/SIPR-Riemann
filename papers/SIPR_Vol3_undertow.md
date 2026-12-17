@@ -188,6 +188,20 @@ On the line that inverse is one face, \(1/2+i\gamma\). \(N_{\mathrm{red}}\) coun
 
 is that equivalence. \(N\) is not two heights. The window is positive \(\gamma\) only. An on-line seat is one face at \(+\gamma\). A separated pair is two faces at that same \(+\gamma\), real parts \(\sigma\) and \(1-\sigma\). The double is the two real parts, not a second \(\gamma\).
 
+Reducing the height makes the two pairings the same shape. That equivalence is mathematical. It is not pure in the physics.
+
+\[
+2P=\mathrm{Light}+\mathrm{Gravity}=\rho+(1-\rho).
+\]
+
+Light leaves. Gravity is the partner that stays, the static hold. The sum is \(1\). The two roles are not two copies of one face.
+
+\[
+N=\mathrm{Electromagnetism},\qquad N_{\mathrm{red}}=\mathrm{Thermodynamics}.
+\]
+
+Electromagnetism is the full count, the engine. Thermodynamics is the reduced count, what remains on the line. Their difference is \(2P\), the other bond. A pure equivalence would let either bond stand for the other. The physics does not. K-Dropz keeps the impurity: the capacitive sum does not include the inductive faces, those faces carry the weight \(\varphi^{-1}\), and a pair that sums to \(1\) off the line is booked rather than spoken.
+
 ## Status
 
 \[

@@ -92,38 +92,72 @@ R^{(1)}=S_{\mathrm{line}}.
 
 The notes sit off the mean fret. That shift is \(Y\) along the line. \(R^{(1)}\) is not what the lock sets to zero. A flat coast would be a different sentence, and it is not Bombieri’s.
 
-The partner of \(R^{(1)}\) is the recovery under \(\tau\), the note read at \(-\Gamma\). On the line the quartet collapses and the partner comes back. Off the line the faces separate by \(2w\) and the partner does not come back as the same standing wave. The residual of the residual is that unrecovered part:
+The partner inside one bond is \(\tau\): What with Why, and Where with How. That recovery is 2D. It returns the other face of the same bond, and the bond already sums to \(1\). The quartet collapses only when the inverse pair \(C\) finds the two bonds are the same bond. Off the line the bonds stay closed and stand apart by \(2w\). The count of those separated quartets is
 
 \[
-R^{(2)}=S_{\mathrm{full}}-S_{\mathrm{line}}=U=2P.
+U=2P.
 \]
+
+The separation itself, \(\mathrm{What}-\mathrm{How}\), is written with the four faces below.
 
 On a surface note the algebra already gives \(R^{(2)}=0\), because \(\Delta(0)=0\). For this Gaussian and \(w>0\), \(\Delta(w)>0\), so \(R^{(2)}\) is the atom. Theorem 20 is that equivalence: the lock is \(R^{(2)}\equiv 0\), and \(R^{(2)}\equiv 0\) is the same sentence as \(U\equiv 0\), \(W[h]=0\), \(P\equiv 0\), and Bombieri. The second residual shows the equivalence and shows the term to set to zero. It is not the sound, and it is not a bound that asks \(F_{\mathrm{near}}\) to be small.
 
 Step 6 in the spine aims a little-o at \(F_{\mathrm{near}}+L\). That sum still contains the sound. Flattening it is not the lock. The quantity the equivalence isolates is \(R^{(2)}\).
 
-The electromagnetic ceiling and the Larmor cling are this second residual read as a static hold. They name \(R^{(2)}\). They do not set it to zero.
+The electromagnetic ceiling is the How face of its bond. The Larmor cling is the Why face, gravity, the static hold of the light–gravity bond. Each names a face. Neither is the separation between the two bonds, and neither sets that separation to zero.
 
-## The inverse
+## The inverse, in four faces
 
-The equivalence is already the lock: \(R^{(2)}\equiv 0\) if and only if Bombieri. The inverse of that lock is the dual recovery of the second residual. \(\tau\) is an involution, so the inverse is the same map. On the chart it is \(\Gamma\mapsto-\Gamma\), which returns the partner face \(1-\rho\).
+The mass is the quartet, not a point in the plane.
 
 \[
-\tau(R^{(2)})=\text{the partner at }-\Gamma.
+Q(\rho)=(\rho,\bar\rho,1-\rho,1-\bar\rho)
+=(\mathrm{What},\mathrm{Where},\mathrm{Why},\mathrm{How}).
 \]
 
-The pair sums to \(1\) either way. The distance to the line is unchanged: \(|\operatorname{Re}\Gamma|/2=w\) on both faces. The inverse closes the pair. It does not collapse the pair. Collapse is \(\operatorname{Re}\Gamma=0\), which is \(R^{(2)}=0\), which is the lock read from the partner side.
+Two bonded pairs. Each sums to \(1\) on the line and off it. That is the functional equation, and it is not the lock.
 
-The admittance is that same inverse read as a number. \(Y=1/z\) is the note at \(-\Gamma\). On the surface \(Y\) is a standing wave. Off the surface \(Y\) is the partner of a width, still a width. The measured shift of a verified note is the surface reading of this inverse. It is not a width.
+\[
+\mathrm{What}+\mathrm{Why}=\rho+(1-\rho)=1,
+\]
+\[
+\mathrm{How}+\mathrm{Where}=(1-\bar\rho)+\bar\rho=1.
+\]
 
-The inverse of the withdrawn compact seat is the admissible Gaussian. The oddness that killed the prime-side mean and the smooth mean, and the centering \(N_{\mathrm{sm}}(T_n)=n-1/2\) that killed the on-line first moment, do not use the compact support. They use the odd probe and the seat definition. The Gaussian carries both, and it extends to the strip. The cost that the withdrawal named is the overlap: a Gaussian seat sees its neighbors. The mean of one window can still vanish. The sentence that every atom is separated from its neighbors was the seat arrow, and it was withdrawn. The inverse does not restore that arrow.
+Light bonds with gravity. Electromagnetism bonds with thermodynamics. \(\tau\) inverts inside both bonds at once: What with Why, and Where with How. A single move \(\Gamma\mapsto-\Gamma\) is that inversion read on one face. It is 2D. It closes a bond that was already closed.
 
-The path-sum is the walk that accepts a recovery only when the inverse returns the same standing wave. That is the surface walk, already verified. It books a recovery that returns a width. Booking is the inverse applied to an uncollapsed pair. It is not the collapse.
+The inverse pair is \(C\). It exchanges the two bonds:
+
+\[
+C:(\mathrm{What},\mathrm{Why})\mapsto(\mathrm{Where},\mathrm{How}).
+\]
+
+\(\tau C\) does both moves. The four maps are these, and no fifth.
+
+The two bonds coincide if and only if the faces agree:
+
+\[
+\mathrm{What}=\mathrm{How}\iff\rho=1-\bar\rho\iff\operatorname{Re}\rho=\tfrac12.
+\]
+
+Then the four points collapse to two. Off the line both bonds still sum to \(1\), and they stand apart by
+
+\[
+R^{(2)}=\mathrm{What}-\mathrm{How}=2\sigma-1,
+\]
+
+with the same real number on the other bond, \(\mathrm{Why}-\mathrm{Where}\). That separation is the second residual. It is what the equivalence sets to zero. The sound, the imaginary part, stays on each bond. \(U=2P\) counts the quartets whose bonds have separated. It is not a leftover inside one pair.
+
+The admittance \(Y=1/z\) is the inverse of one face. Read at \(-\Gamma\) it is \(\tau\) on that face. It does not compare the bonds. The comparison is \(C\).
+
+The path-sum accepts a quartet only when both bonds recover and the inverse pair returns the same bond. That is the collapse. A recovery that returns the other bond at a different width is booked. Booking is not the collapse.
+
+The withdrawn compact seat is unchanged. Its oddness and its centering live on one window. They do not compare the two bonds. The Gaussian extends, and the seats overlap. The inverse pair does not restore the withdrawn separation arrow.
 
 ## Status
 
 \[
-N=N_{\mathrm{sm}}+R^{(1)}+R^{(2)},\qquad R^{(1)}=S_{\mathrm{line}},\qquad R^{(2)}=U.
+N=N_{\mathrm{sm}}+R^{(1)}+U,\qquad R^{(1)}=S_{\mathrm{line}},\qquad U=2P.
 \]
 
-The coastline keeps \(R^{(1)}\). The lock is \(R^{(2)}\equiv 0\). The inverse of the lock is the partner recovery under \(\tau\). The recovery closes the pair and preserves the width. Theorem 20 is that lock, read from either face. This note does not set the second residual to zero. Clay remains for peer review.
+\(R^{(1)}\) is the sound on the bonds. The coastline keeps it. The lock is the inverse pair: the two bonds are one bond, which is \(R^{(2)}=0\), which is \(U\equiv 0\). Theorem 20 is that lock. This note does not set the separation to zero. Clay remains for peer review.

@@ -17,7 +17,7 @@ N(T)=N_{\mathrm{sm}}(T)+S_{\mathrm{line}}(T)+U(T),
 U(T):=2P(T)=H(T)=S_{\mathrm{full}}(T)-S_{\mathrm{line}}(T).
 \]
 
-\(N_{\mathrm{sm}}+S_{\mathrm{line}}\) is the surface. It is the smooth clock plus the oscillation of the zeros that sit on \(\operatorname{Re}=1/2\). \(U\) is the undertow. One off-line quartet in the window adds \(1\) to \(P\) and \(2\) to \(N\). The surface formula does not show that term. That is why the top can look calm while \(U\) is not known to vanish.
+\(N_{\mathrm{sm}}+S_{\mathrm{line}}\) is the surface. It is the smooth clock plus the oscillation of the zeros that sit on \(\operatorname{Re}=1/2\). \(U\) is the undertow. The quartet separates into the two bonds. The window then holds one bonded pair, not four faces: What and How, the same height, real parts summing to \(1\). That pair is \(P\). The \(2\) in \(2P\) is the two faces of that pair. Why and Where are the lower partners and are not counted again.
 
 ## Spine
 
@@ -92,11 +92,13 @@ R^{(1)}=S_{\mathrm{line}}.
 
 The notes sit off the mean fret. That shift is \(Y\) along the line. \(R^{(1)}\) is not what the lock sets to zero. A flat coast would be a different sentence, and it is not Bombieri’s.
 
-The partner inside one bond is \(\tau\): What with Why, and Where with How. That recovery is 2D. It returns the other face of the same bond, and the bond already sums to \(1\). The quartet collapses only when the inverse pair \(C\) finds the two bonds are the same bond. Off the line the bonds stay closed and stand apart by \(2w\). The count of those separated quartets is
+The partner inside one bond is \(\tau\): What with Why, and Where with How. That recovery is 2D. It returns the other face of the same bond, and the bond already sums to \(1\). The quartet collapses only when the inverse pair \(C\) finds the two bonds are the same bond. Off the line the bonds stay closed and stand apart by \(2w\). What the window then holds is one bonded pair, What with How. That pair is \(P\), and
 
 \[
-U=2P.
+U=2P
 \]
+
+is its two faces.
 
 The separation itself, \(\mathrm{What}-\mathrm{How}\), is written with the four faces below.
 
@@ -146,7 +148,7 @@ Then the four points collapse to two. Off the line both bonds still sum to \(1\)
 R^{(2)}=\mathrm{What}-\mathrm{How}=2\sigma-1,
 \]
 
-with the same real number on the other bond, \(\mathrm{Why}-\mathrm{Where}\). That separation is the second residual. It is what the equivalence sets to zero. The sound, the imaginary part, stays on each bond. \(U=2P\) counts the quartets whose bonds have separated. It is not a leftover inside one pair.
+with the same real number on the other bond, \(\mathrm{Why}-\mathrm{Where}\). That separation is the second residual. The sound stays on each bond. After the separation, \(P\) is the one bonded pair the window holds, What with How. \(U=2P\) is the two faces of that pair. It is not a count of quartets.
 
 The admittance \(Y=1/z\) is the inverse of one face. Read at \(-\Gamma\) it is \(\tau\) on that face. It does not compare the bonds. The comparison is \(C\).
 
@@ -170,7 +172,7 @@ The four faces sit on steps that are already closed. They are not a new gap in f
 2P(T)=N(T)-N_{\mathrm{red}}(T).
 \]
 
-One unit of \(P\) is one quartet whose bonds have separated. The separation \(\mathrm{What}-\mathrm{How}=2\sigma-1\) is the geometry of that unit. \(U=2P\) is the count of those units. Accounting for \(P\) is subtracting the on-line count from the closed left side. It is not a fifth bound.
+One unit of \(P\) is one bonded pair after the quartet has separated: What with How, same height, real parts summing to \(1\). Why and Where stay below and are not a second \(P\). The separation \(\mathrm{What}-\mathrm{How}=2\sigma-1\) is the width inside that pair. \(U=2P\) is the two faces of the pair. Accounting for \(P\) is subtracting the on-line count from the closed left side. It is not a fifth bound.
 
 ## Status
 
@@ -178,4 +180,4 @@ One unit of \(P\) is one quartet whose bonds have separated. The separation \(\m
 N=N_{\mathrm{sm}}+R^{(1)}+2P.
 \]
 
-The bounds, the strips on the named regimes, and the left side stand. \(P\) is the difference those leave. A unit of that difference is one separated quartet. Theorem 20 says that difference vanishes for every \(T\) if and only if the bonds are one bond. Clay remains for peer review.
+The bounds, the strips on the named regimes, and the left side stand. \(P\) is the bonded pair those leave in the window, not the quartet. Theorem 20 says that pair is absent for every \(T\) if and only if the bonds are one bond. Clay remains for peer review.

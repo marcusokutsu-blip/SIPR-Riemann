@@ -154,10 +154,28 @@ The path-sum accepts a quartet only when both bonds recover and the inverse pair
 
 The withdrawn compact seat is unchanged. Its oddness and its centering live on one window. They do not compare the two bonds. The Gaussian extends, and the seats overlap. The inverse pair does not restore the withdrawn separation arrow.
 
+## Order
+
+The four faces sit on steps that are already closed. They are not a new gap in front of those steps.
+
+1. Bounds. Closed. The envelope ratio is \(\exp((1-4w^2)/(8\delta^2))\). It is Lemma 2 of the upper bound. Outer width, truncation before the saddle, the smooth clock, and the mean square over height are under the atom on the regimes already named.
+
+2. Strips. Closed on those regimes. \(w>1/2\) is under the atom with no oscillation required. The lip of the cell, the clock, and a typical height are closed inside the critical strip. A quartet is not free to sit anywhere. The bounds say where a width is already too expensive.
+
+3. Left side. Closed. The count \(N(T)\) is the left side of the window. The residual path-sum is the left side of the walk, verified V1–V4. Neither is reopened by naming four faces.
+
+4. \(P\) is accounted. It is not a missing estimate.
+
+\[
+2P(T)=N(T)-N_{\mathrm{red}}(T).
+\]
+
+One unit of \(P\) is one quartet whose bonds have separated. The separation \(\mathrm{What}-\mathrm{How}=2\sigma-1\) is the geometry of that unit. \(U=2P\) is the count of those units. Accounting for \(P\) is subtracting the on-line count from the closed left side. It is not a fifth bound.
+
 ## Status
 
 \[
-N=N_{\mathrm{sm}}+R^{(1)}+U,\qquad R^{(1)}=S_{\mathrm{line}},\qquad U=2P.
+N=N_{\mathrm{sm}}+R^{(1)}+2P.
 \]
 
-\(R^{(1)}\) is the sound on the bonds. The coastline keeps it. The lock is the inverse pair: the two bonds are one bond, which is \(R^{(2)}=0\), which is \(U\equiv 0\). Theorem 20 is that lock. This note does not set the separation to zero. Clay remains for peer review.
+The bounds, the strips on the named regimes, and the left side stand. \(P\) is the difference those leave. A unit of that difference is one separated quartet. Theorem 20 says that difference vanishes for every \(T\) if and only if the bonds are one bond. Clay remains for peer review.

@@ -13,6 +13,7 @@ The work is for the Quadratic Relativity thesis and for the K-Dropz / REN runtim
 | [SIPR_Vol3_upper_bound.md](SIPR_Vol3_upper_bound.md) | The envelope as a closed ratio. Outer strip seated. Interior refused. 15 December 2026 |
 | [SIPR_Vol3_five_block_crosswalk.md](SIPR_Vol3_five_block_crosswalk.md) | Closed cycles and laboratory bounds, and the unbridged prime sum. 15 December 2026 |
 | [SIPR_Vol3_prime_side_ledger.md](SIPR_Vol3_prime_side_ledger.md) | Proved regimes, pinned cell pieces, and the open line at fixed width. 15 December 2026 |
+| [SIPR_Vol3_undertow.md](SIPR_Vol3_undertow.md) | Surface \(N_{\mathrm{sm}}+S_{\mathrm{line}}\) and undertow \(U=2P\), equated to the spine, 17 December 2026 |
 | [SIPR_Larmor_Cling_ML.txt](SIPR_Larmor_Cling_ML.txt) | Residual-gravity flux for REN and Verilog: booked leftover re-posted as cling |
 
 Author of the volume: Marcus Scott Okutsu.

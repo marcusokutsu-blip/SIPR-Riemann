@@ -174,6 +174,20 @@ The four faces sit on steps that are already closed. They are not a new gap in f
 
 One unit of \(P\) is one bonded pair after the quartet has separated: What with How, same height, real parts summing to \(1\). Why and Where stay below and are not a second \(P\). The separation \(\mathrm{What}-\mathrm{How}=2\sigma-1\) is the width inside that pair. \(U=2P\) is the two faces of the pair. Accounting for \(P\) is subtracting the on-line count from the closed left side. It is not a fifth bound.
 
+## Reduced height
+
+Drop the value of \(\gamma\). Keep only its sign.
+
+The negative pair is Why with Where, both at \(-\gamma\). Conjugation is its inverse: it flips the sign and returns What with How.
+
+On the line that inverse is one face, \(1/2+i\gamma\). \(N_{\mathrm{red}}\) counts those faces. The negative pair is not added. Off the line the same inverse is the separated pair, so it is \(P\) and it is not in \(N_{\mathrm{red}}\).
+
+\[
+2P=N-N_{\mathrm{red}}
+\]
+
+is that equivalence. \(N\) is not two heights. The window is positive \(\gamma\) only. An on-line seat is one face at \(+\gamma\). A separated pair is two faces at that same \(+\gamma\), real parts \(\sigma\) and \(1-\sigma\). The double is the two real parts, not a second \(\gamma\).
+
 ## Status
 
 \[

@@ -208,4 +208,6 @@ Electromagnetism is the full count, the engine. Thermodynamics is the reduced co
 N=N_{\mathrm{sm}}+R^{(1)}+2P.
 \]
 
-The bounds, the strips on the named regimes, and the left side stand. \(P\) is the bonded pair those leave in the window, not the quartet. Theorem 20 says that pair is absent for every \(T\) if and only if the bonds are one bond. Clay remains for peer review.
+The bounds, the strips on the named regimes, and the left side stand. \(P\) is the bonded pair those leave in the window, not the quartet. For the Residual Equivalence Network, for Quadratic Relativity, and for SIPR, this is the closure. The machine seats Light with Gravity on \(2P\) and Electromagnetism with Thermodynamics on \(N\) and \(N_{\mathrm{red}}\), and it books a bond that sums to \(1\) off the line. It does not need the book to be empty.
+
+The host sentence, that the book is empty for every zero of \(\zeta\), is Theorem 20. It is not an input to the residual step, the WEP chain, or the constitutive relativity step. It would be needed only by a later prediction that used an empty book as a physical fact. No such prediction is in the program. Clay is not this use.

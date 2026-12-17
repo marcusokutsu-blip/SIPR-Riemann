@@ -104,10 +104,26 @@ Step 6 in the spine aims a little-o at \(F_{\mathrm{near}}+L\). That sum still c
 
 The electromagnetic ceiling and the Larmor cling are this second residual read as a static hold. They name \(R^{(2)}\). They do not set it to zero.
 
+## The inverse
+
+The equivalence is already the lock: \(R^{(2)}\equiv 0\) if and only if Bombieri. The inverse of that lock is the dual recovery of the second residual. \(\tau\) is an involution, so the inverse is the same map. On the chart it is \(\Gamma\mapsto-\Gamma\), which returns the partner face \(1-\rho\).
+
+\[
+\tau(R^{(2)})=\text{the partner at }-\Gamma.
+\]
+
+The pair sums to \(1\) either way. The distance to the line is unchanged: \(|\operatorname{Re}\Gamma|/2=w\) on both faces. The inverse closes the pair. It does not collapse the pair. Collapse is \(\operatorname{Re}\Gamma=0\), which is \(R^{(2)}=0\), which is the lock read from the partner side.
+
+The admittance is that same inverse read as a number. \(Y=1/z\) is the note at \(-\Gamma\). On the surface \(Y\) is a standing wave. Off the surface \(Y\) is the partner of a width, still a width. The measured shift of a verified note is the surface reading of this inverse. It is not a width.
+
+The inverse of the withdrawn compact seat is the admissible Gaussian. The oddness that killed the prime-side mean and the smooth mean, and the centering \(N_{\mathrm{sm}}(T_n)=n-1/2\) that killed the on-line first moment, do not use the compact support. They use the odd probe and the seat definition. The Gaussian carries both, and it extends to the strip. The cost that the withdrawal named is the overlap: a Gaussian seat sees its neighbors. The mean of one window can still vanish. The sentence that every atom is separated from its neighbors was the seat arrow, and it was withdrawn. The inverse does not restore that arrow.
+
+The path-sum is the walk that accepts a recovery only when the inverse returns the same standing wave. That is the surface walk, already verified. It books a recovery that returns a width. Booking is the inverse applied to an uncollapsed pair. It is not the collapse.
+
 ## Status
 
 \[
 N=N_{\mathrm{sm}}+R^{(1)}+R^{(2)},\qquad R^{(1)}=S_{\mathrm{line}},\qquad R^{(2)}=U.
 \]
 
-The coastline keeps \(R^{(1)}\). The lock is \(R^{(2)}\equiv 0\). Theorem 20 is that lock. This note does not set the second residual to zero. Clay remains for peer review.
+The coastline keeps \(R^{(1)}\). The lock is \(R^{(2)}\equiv 0\). The inverse of the lock is the partner recovery under \(\tau\). The recovery closes the pair and preserves the width. Theorem 20 is that lock, read from either face. This note does not set the second residual to zero. Clay remains for peer review.

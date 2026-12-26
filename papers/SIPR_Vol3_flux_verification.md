@@ -174,7 +174,39 @@ Ramanujan’s closure is a different group and a different remainder. \(E_2^*\) 
 
 So the flux is closed under the web, and it is closed because the quadratic snap is kept in the ledger. It is not modular in Ramanujan’s sense. Using his word for the Klein law imports the group he was using, which is the geometry this account is not using. Proposition 2 is the web law: the posting defect is zero at every latitude precisely when \(\kappa\) is booked. Drop \(\kappa\) and the two faces do not return the primaries. Nothing in that sentence puts \(R_n^{(2)}\) under \(\mathrm{SL}_2(\mathbb{Z})\), and nothing in it forces \(w=0\).
 
-## 6. Ledger
+## 7. The inverse bond
+
+Read \(3/(\pi y)\) as Ramanujan’s term. There is no factor \(x\) in it.
+
+The aeon hands two faces. One face can be this geometric term. The other face is its partner. An inverse bond is a relation that returns each face from the other. Two relations are available, and only one of them holds.
+
+**Multiplicative.** The reciprocal of the geometric term is
+
+\[
+\left(\frac{3}{\pi y}\right)^{-1}=\frac{\pi y}{3},\qquad \frac{3}{\pi y}\cdot\frac{\pi y}{3}=1.
+\]
+
+The product is the constant \(1\), at every \(y>0\). That is an inverse pair: each face is the reciprocal of the other. In the undertow the separation of the bonds is the linear residual \(2\sigma-1\). On a common transverse coordinate \(t\) that separation is \(2t\), and
+
+\[
+\frac{3}{\pi t}\cdot(2t)=\frac{6}{\pi},
+\]
+
+again a constant. So the geometric term and the linear separation are inverse faces up to the fixed factor \(6/\pi\), once both are written in the same coordinate. The aeon is that block. The geometry is the face \(3/(\pi t)\). The linear residual is the reflected face, the coordinate itself.
+
+**What the modular involution actually does.** Under \(\tau\mapsto-1/\tau\),
+
+\[
+\frac{3}{\pi y}\longmapsto\frac{3}{\pi\,y/|\tau|^2}=|\tau|^2\cdot\frac{3}{\pi y}.
+\]
+
+The partner produced by Ramanujan’s inversion is the same term times the weight \(|\tau|^2\). It is not the reciprocal, and it is not \(\kappa\).
+
+**Where the quadratic snap does not sit.** The web snap \(\kappa(n,w)=n^{w}+n^{-w}-2\) is not the reciprocal of \(3/(\pi y)\). Their product is not a constant. \(\kappa\) is the second posting, quadratic in the latitude. It is the remainder the Klein law books. It is not the reflected face of \(3/(\pi y)\).
+
+So the inverse bonded pair is the geometric term with the linear separation, product constant, and only after the transverse coordinates are the same coordinate. The quadratic flux stays the web snap. Putting \(\kappa\) on the reciprocal of \(3/(\pi y)\) is not an identity.
+
+## 8. Ledger
 
 | Sentence | Status |
 | --- | --- |
@@ -189,5 +221,8 @@ So the flux is closed under the web, and it is closed because the quadratic snap
 | That closure is Ramanujan’s modular law | False. His group is \(\mathrm{SL}_2(\mathbb{Z})\); his correction is \(3/(\pi y)\). |
 | The quadratic order is why the correction is \(\kappa\) and not \(3/(\pi y)\) | The expansion. A second posting starts at \(w^2\). |
 | \(T_{\mathrm{flux}}(w)<\Delta(w)\) for \(0<w<1/2\) | Not claimed. Open. |
+| \(3/(\pi y)\) and \(\pi y/3\) are inverse faces | Identity. Their product is \(1\). |
+| \(3/(\pi t)\) and the linear separation \(2t\) | Identity after one coordinate. Product \(6/\pi\). |
+| \(3/(\pi y)\) and \(\kappa(n,w)\) are that pair | False. The product is not constant. |
 
 The kintsugi keeps the booking. It does not keep the vanishing as if the modular law had proved it.

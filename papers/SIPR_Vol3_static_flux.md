@@ -114,6 +114,34 @@ Algebraic geometry has already finished this step in the cases it can reach. Wei
 
 The number-field Riemann hypothesis is not that theorem. The analogies do not derive it. What combines is the motion. The incomplete series (Ramanujan’s \(P\), the mock theta, the SIPR first residual, the point count before cohomology) is posted against its completion (the non-holomorphic term, Zwegers’s shadow, the second residual, Frobenius). The defect of the posting is what the linear side is allowed to read. In every case that has been finished, the linear side sees a form whose zeros or coefficients are constrained. In the number-field case the same posting has been written and the constraint has not been forced.
 
+## P as the static flux
+
+The series Ramanujan called \(P\) is the weight-two Eisenstein series
+
+\[
+P(q)=1-24\sum_{k\ge 1}\frac{k q^k}{1-q^k}=1-24\sum_{n\ge 1}\sigma(n)q^n.
+\]
+
+It is not modular. The lattice sum of weight two converges only conditionally; the value depends on the order of the terms. Summing row by row gives the q-series above. Turning the lattice (the modular inversion \(\tau\mapsto -1/\tau\)) changes the order and leaves a remainder. The remainder is \(3/(\pi y)\), where \(y=\operatorname{Im}(\tau)\). The completed series
+
+\[
+P(q)-\frac{3}{\pi y}
+\]
+
+transforms as a modular form of weight two. The correction depends only on the imaginary part. It carries no oscillation in the real direction. It is the static flux of that lattice sum.
+
+The same motion is written on the prime weight. The absolute majorant charges every block at pole scale. The two faces add, the primary is taken back twice, and the surplus that remains is
+
+\[
+R_n^{(2)}(w)=n^{-1/2}\cdot 2\bigl(\cosh(w\log n)-1\bigr).
+\]
+
+It depends only on the latitude \(w\). It carries no phase. It is zero at every prime precisely when \(w=0\). The Gaussian-weighted sum of these surpluses is the tail that the majorant was holding after the oscillatory part has been returned to the sound.
+
+\(y\) and \(w\) are the same coordinate written in two charts. In the upper half-plane, \(y\) is the distance from the real line. On the critical strip, \(w=|\sigma-1/2|\) is the distance from the critical line. Both are transverse. Both are even under the partner map that sends the face to its opposite. The correction that locks \(P\) is a function of \(y\) alone. The correction that locks the prime-side account is a function of \(w\) alone. In both writings the oscillatory or holomorphic count is the first residual. The even remainder in the transverse direction is the second residual. That second residual is the static flux.
+
+The two series are not the same function. \(P\) generates divisor sums. \(R_n^{(2)}\) is a second difference of a prime weight. The pattern is the same. An incomplete count, posted against the order of summation or against the partner face, leaves an even remainder in the transverse coordinate. That remainder is what lets the linear transformation law be read. In the modular case the remainder has been written and the form closes. In the prime-weight case the remainder has been written and the vanishing of the remainder is the open sentence.
+
 ## The same difference on the test
 
 The Gaussian does the same thing in the height variable. Definition 8 is already the second residual of \(h\):

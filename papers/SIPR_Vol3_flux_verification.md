@@ -252,7 +252,7 @@ is set equal to the MICROSCOPE scale by defining \(c_{\mathrm{QR}}^{\mathrm{nat}
 
 **The sentence they do not close.** \(R_n^{(2)}(w)=0\) for every prime power if and only if \(w=0\). Law A balances at a nonzero \(t\). Law B keeps a nonzero ripple. Law C states the equivalence and does not force it. Law D caps an Eötvös ratio. Using the balance law to force the snap to zero would identify two different fixed points.
 
-## 10. Ledger
+## 12. Ledger
 
 | Sentence | Status |
 | --- | --- |
@@ -272,5 +272,37 @@ is set equal to the MICROSCOPE scale by defining \(c_{\mathrm{QR}}^{\mathrm{nat}
 | \(3/(\pi y)\) and \(\kappa(n,w)\) are that pair | False. The product is not constant. |
 | Laws A–D balance the pair and book the quadratic remainder | The closure the formulas give. Balance at \(t=\sqrt{3/(2\pi)}\), not at \(0\). |
 | Those laws force \(w=0\) | False. The balance and the snap zero are different fixed points. |
+| The two balances bound the cell; ratio \(\sqrt{6/\pi}\) | Identity of the two equalities. Sound wall and light wall. |
+| That interval is \(\kappa(n,w)\) | False. The interval names the region the flux holds. |
 
 The kintsugi keeps the booking. It does not keep the vanishing as if the modular law had proved it.
+
+## 11. The two walls of the cell
+
+The two balances of Law A are not two competing closures. They are the two places the inverse faces match, and they bound the interval in which the faces are ordered without either having collapsed.
+
+On the common transverse coordinate \(t>0\):
+
+\[
+t_{\mathrm{sound}}=\sqrt{\frac{3}{2\pi}}\approx0.691,
+\qquad
+t_{\mathrm{light}}=\frac{3}{\pi}\approx0.955.
+\]
+
+\(t_{\mathrm{sound}}\) is the equality of the geometric term with the linear separation \(2t\). That is the first residual: the oscillatory lift that can still cancel, the path of least resistance inside the cone. \(t_{\mathrm{light}}\) is the equality of the geometric term with its pure reciprocal \(\pi t/3\). That is the primary geometry: the spherical emission on the cone, the null face.
+
+Their ratio is not free. It is the square root of the product constant of the separation bond:
+
+\[
+\frac{t_{\mathrm{light}}}{t_{\mathrm{sound}}}=\sqrt{\frac{6}{\pi}}.
+\]
+
+The interval between them is the cell. Its width is
+
+\[
+t_{\mathrm{light}}-t_{\mathrm{sound}}\approx0.264.
+\]
+
+In the big-bang writing already filed, the light is the spherical emission, the sound is the first residual that travels inside the cone, and the gravity is the even remainder that remains after the light has faded and the sound has reflected. That remainder is the static flux. It is the pressure that holds the cell open between the two walls. At the center of the cell, \(t=0\), the flux vanishes and the cell collapses to the line. Neither wall is that center.
+
+The interval is named by the two equalities. It is not a formula for \(\kappa(n,w)\), and it does not set \(w=0\). The vanishing of the flux at every prime power remains the open number-field sentence. What the two points supply is the boundary of the region the flux holds.

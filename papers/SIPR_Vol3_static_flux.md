@@ -84,6 +84,8 @@ The parallels below are charts for the booked remainder. They are not identities
 
 - **The big-bang cell.** The light is the spherical emission on the cone. The sound is the path of least resistance inside the cone, the first residual that can still cancel by oscillation. The gravity is the harmonic wave that remains after the light has faded and the sound has been reflected: the residual of the residual, the static pressure that holds the cell. The expanding cell is the Gaussian envelope. The rebound is the partner map. The equilibrium is the place where the flux is zero.
 
+  The two balances of the inverse bond are the walls of that cell. The sound wall is the equality of the geometric term with the linear separation, \(t=\sqrt{3/(2\pi)}\approx0.691\). The light wall is the equality of the geometric term with its pure reciprocal, \(t=3/\pi\approx0.955\). Their ratio is \(\sqrt{6/\pi}\), the square root of the product constant of the separation bond. The static flux is the pressure that holds the interval open. Neither wall is the center where the flux vanishes.
+
 - **The Riemann sphere and the quadratic prime.** One prime is one sphere. The equator is the critical line. The latitude is \(w\). The tangential coordinate is the sound. The normal coordinate is the flux. A quadratic prime is not a prime of a quadratic field; it is the quadratic term in the latitude, \(R_n^{(2)}\sim n^{-1/2}(w\log n)^2\). The sphere lies on the line precisely when that term vanishes.
 
 - **The undertow.** The surface is the smooth clock plus the on-line sound. The current underneath is the flux. The coast looks calm because the first residual has cancelled across the pair. What remains is the even remainder. Setting that remainder to zero is the lock.

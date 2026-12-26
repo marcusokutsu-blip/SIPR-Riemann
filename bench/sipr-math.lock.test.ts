@@ -1,0 +1,51 @@
+import assert from "node:assert/strict";
+import test from "node:test";
+import { lockOnC, staticFlux } from "./sipr-math.ts";
+
+function phi(n: number, w: number): number {
+  return n ** -0.5 * Math.exp(-w * Math.log(n));
+}
+
+test("the lock splits the plane and the normal factor is idle only on the line", () => {
+  const on = lockOnC(0.5, 14.134725, 500);
+  assert.ok(Math.abs(on.normal) < 1e-12);
+  assert.ok(Math.abs(on.tangent - 2 * 14.134725) < 1e-9);
+  assert.equal(on.partnerNormal, -on.normal);
+  assert.equal(on.partnerTangent, -on.tangent);
+  assert.ok(Math.abs(on.soundCos - on.dressedCos) < 1e-9);
+  assert.ok(Math.abs(on.soundSin - on.dressedSin) < 1e-9);
+
+  const off = lockOnC(0.7, 14.134725, 500);
+  assert.ok(Math.abs(off.normal - 0.4) < 1e-12);
+  assert.ok(Math.abs(off.soundCos - off.dressedCos) > 1e-8);
+});
+
+test("the second residual is the sum of the two lifts and vanishes only at w = 0", () => {
+  const n = 7;
+  const w = 0.2;
+  const lift = (v: number) => phi(n, v) - phi(n, 0);
+  assert.equal(staticFlux(n, 0), 0);
+  assert.ok(Math.abs(staticFlux(n, w) - staticFlux(n, -w)) < 1e-12);
+  assert.ok(Math.abs(lift(w) + lift(-w) - staticFlux(n, w)) < 1e-12);
+  assert.ok(staticFlux(n, w) > 0);
+});
+
+import { aeonWeb } from "./sipr-math.ts";
+
+test("one Aeon: the excess is the missing 1, and the snap is not that excess", () => {
+  const on = aeonWeb(2, 0);
+  assert.equal(on.additiveClose, 2);
+  assert.equal(on.multiplicativeClose, 1);
+  assert.equal(on.excess, 1);
+  assert.equal(on.inverseProduct, 1);
+  assert.equal(on.remainder, 0);
+  assert.equal(on.bombieriTerm, true);
+
+  const off = aeonWeb(2, 0.2);
+  assert.equal(off.excess, 1);
+  assert.ok(Math.abs(off.inverseProduct - 1) < 1e-12);
+  assert.ok(off.remainder > 0);
+  assert.ok(Math.abs(off.excess - off.remainder) > 0.5);
+  assert.equal(off.bombieriTerm, false);
+  assert.ok(Math.abs(off.dressed - off.remainder / Math.sqrt(2)) < 1e-12);
+});

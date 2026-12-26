@@ -28,13 +28,17 @@ The full index is [papers/README.md](papers/README.md).
 
 ## Equations
 
-[bench/sipr-math.ts](bench/sipr-math.ts) is the TypeScript module the bench runs. It locks a trial point of ξ on ℂ: the chart Γ, the tangential prime sum, and the static flux \(R^{(2)}\). It also carries Hardy’s Z on the line, the Gaussian atom, the envelope ratio, the four maps, and a local elliptic probe. Hardy’s Z is the restriction to the line, not the lock. The elliptic probe is a local trace, not BSD. Nothing in the module forces \(w=0\).
+[bench/sipr-math.ts](bench/sipr-math.ts) is the TypeScript module the bench runs. [bench/sipr-math.lock.test.ts](bench/sipr-math.lock.test.ts) checks the split of the plane, the second residual, and the excess. [bench/critical-bench.tsx](bench/critical-bench.tsx) is the lock panel. It reports the additive close \(1+1=2\), the multiplicative close \(1\times 1=1\), the excess \(2-1=1\), and the snap \(\kappa(n,w)\). The excess is constant. The snap is a property of the weight. Neither one forces \(w=0\) at a zero of \(\zeta\). The interior comparison stays open. The panel also carries Hardy’s Z on the line, the Gaussian atom, and the envelope ratio. Hardy’s Z is the restriction to the line, not the lock. Nothing in the module forces \(w=0\).
+
+Run the check with `node --experimental-strip-types --test bench/sipr-math.lock.test.ts`.
 
 ## Layout
 
 ```text
-papers/            desk copies of the Volume 3 notes, with their own index
-bench/sipr-math.ts equations used by the Critical Bench
+papers/                         desk copies of the Volume 3 notes, with their own index
+bench/sipr-math.ts              equations used by the Critical Bench
+bench/sipr-math.lock.test.ts    the lock check: plane split, second residual, excess ≠ snap
+bench/critical-bench.tsx        the lock panel. It does not close the interior strip
 ```
 
 Author of the volume: Marcus Scott Okutsu · Independent researcher · Fresno, California

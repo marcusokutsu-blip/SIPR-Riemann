@@ -274,6 +274,9 @@ is set equal to the MICROSCOPE scale by defining \(c_{\mathrm{QR}}^{\mathrm{nat}
 | Those laws force \(w=0\) | False. The balance and the snap zero are different fixed points. |
 | The two balances bound the cell; ratio \(\sqrt{6/\pi}\) | Identity of the two equalities. Sound wall and light wall. |
 | That interval is \(\kappa(n,w)\) | False. The interval names the region the flux holds. |
+| The odd scramble inverts under \(w\mapsto -w\); the flux is the unique fixed piece | Proposition 5. \(R_n^{(2)}=R_n^{(1)}(w)+R_n^{(1)}(-w)\). |
+| That flux is the anti-self-dual Weyl spinor | Not an identity. Penrose’s googly problem stays a host statement. |
+| The white-hole rebound deletes the booked flux | False. It is the dual inverse of the same seat. |
 
 The kintsugi keeps the booking. It does not keep the vanishing as if the modular law had proved it.
 
@@ -306,3 +309,29 @@ t_{\mathrm{light}}-t_{\mathrm{sound}}\approx0.264.
 In the big-bang writing already filed, the light is the spherical emission, the sound is the first residual that travels inside the cone, and the gravity is the even remainder that remains after the light has faded and the sound has reflected. That remainder is the static flux. It is the pressure that holds the cell open between the two walls. At the center of the cell, \(t=0\), the flux vanishes and the cell collapses to the line. Neither wall is that center.
 
 The interval is named by the two equalities. It is not a formula for \(\kappa(n,w)\), and it does not set \(w=0\). The vanishing of the flux at every prime power remains the open number-field sentence. What the two points supply is the boundary of the region the flux holds.
+
+## 13. The one inverse of the scramble
+
+The inversion on the latitude is \(w\mapsto -w\). It has order 2. Split the prime weight into the part this inversion flips and the part it fixes.
+
+\[
+S_n(w)=\frac12\bigl(\varphi_n(w)-\varphi_n(-w)\bigr)=-n^{-1/2}\sinh(w\log n).
+\]
+
+\(S_n\) is odd: \(S_n(-w)=-S_n(w)\). That is the scramble. Each face is the inverse of the other, and the inversion cancels it against its partner. The even defect is already \(R_n^{(2)}\). By Proposition 2,
+
+\[
+R_n^{(2)}(w)=R_n^{(1)}(w)+R_n^{(1)}(-w),
+\]
+
+and \(R_n^{(2)}(-w)=R_n^{(2)}(w)\). The inversion fixes the flux. It does not cancel it.
+
+**Proposition 5.** For a function of one real latitude, the part fixed by \(w\mapsto -w\) is unique. On the prime weight that part, measured from the on-line value, is \(R_n^{(2)}\).
+
+*Proof.* Any \(f\) splits as \(f=f_{+}+f_{-}\) with \(f_{\pm}(w)=\tfrac12\bigl(f(w)\pm f(-w)\bigr)\), and the splitting is unique. Apply it to \(\varphi_n(w)-\varphi_n(0)\). The odd part is \(S_n\). The even part is \(\tfrac12 R_n^{(2)}\). No other term of one latitude is fixed by the inversion.
+
+So the flux is not a second scramble, and it is not a fifth face. It is the one piece the inverse of the scramble cannot cancel. The black-hole seat books that piece and does not emit it. The white-hole rebound is the dual inverse of that same seat: it returns the booked flux. It does not create a new mass, and it does not delete the face. The jumble of mass and energy before the rebound is this booked even piece.
+
+Penrose’s twistor incidence writes one null sphere, one helicity. The googly problem is the missing inverse helicity in that geometry. The Weyl curvature hypothesis says the initial singularity is not scrambled and a black-hole singularity is. Those are host statements. They are not an identity between a Weyl spinor and \(R_n^{(2)}\). The parallel that the formulas do close is the uniqueness: once both odd faces are posted, one even term remains, and the inverse law holds if and only if that term is kept. Drop it and the two faces do not return the primaries. Keep it and the defect is zero at every latitude, including off the line.
+
+This does not set \(w=0\). The center of the cell is where the flux vanishes. The seat books the flux where it does not.

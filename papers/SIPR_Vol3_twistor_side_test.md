@@ -73,6 +73,8 @@ The Gaussian atom and the Larmor residual are now written in their own roles:
 
 There is still no derived map \(w\leftrightarrow\gamma_{\mathrm{Lorentz}}\). Using the Larmor factor to force the prime side below the atom would be an ad hoc closure. It is not used. The interior strip of the prime-side ledger remains open. Theorem 20 remains an equivalence.
 
+The inverse parallel that does close is on the latitude, not on the Weyl spinor. The odd scramble \(S_n(w)=-n^{-1/2}\sinh(w\log n)\) is sent to its negative by \(w\mapsto -w\). The even flux is the unique piece that inversion fixes, and it equals the sum of the two odd faces. The black-hole seat books that piece. The white-hole rebound is the dual inverse of the same seat: the jumble comes back out, and no new mass is added. Penrose’s incidence writes one helicity. The googly problem is his missing inverse helicity. That problem is not solved by naming \(R_n^{(2)}\) a Weyl component. The algebra closes the inverse law of the posting. It does not close his.
+
 ## What REN and the Verilog manager may use now
 
 The incidence relation has a computational reading that is already an algorithm in the residual machine, and does not depend on closing the Riemann cell.
@@ -98,6 +100,9 @@ Inference acceleration that is allowed now: contract to the stored reflection be
 | Gaussian atom \(\kappa(h;w,\gamma)\) | identity of the test; not non-existence of \(w>0\) |
 | Larmor non-relativistic power | constitutive residual-gravity flux; static cling / glue after the null-cone baseline is factored off; not a host identity with \(G_{\mu\nu}\); not a bound on the prime sum |
 | Map between \(w\) and proper acceleration | not derived |
+| Odd scramble \(S_n(w)=-n^{-1/2}\sinh(w\log n)\) | identity; inverted by \(w\mapsto -w\) |
+| Flux \(R_n^{(2)}\) as the unique piece that inversion fixes | Proposition 5 of the flux verification; the booked jumble before rebound |
+| Flux identified with the anti-self-dual Weyl spinor | not an identity; googly problem remains host |
 | REN check-before-search | algorithm already locked; usable without closing the cell |
 | Verilog joint gate | unchanged |
 | Theorem 20 | equivalence; not a derivation of Bombieri’s sentence |

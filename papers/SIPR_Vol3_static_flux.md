@@ -44,6 +44,44 @@ R_n^{(2)}(w)=n^{-1/2}(w\log n)^2+O(w^4(\log n)^4).
 
 The second residual is quadratic in the latitude. That is the quadratic prime: not a prime of a quadratic field, the quadratic term in the width.
 
+## The posting
+
+The second residual is not a third sum. It is posted against the first residual and against the primary.
+
+The primary factor is the on-line weight \(\varphi_n(0)\). One face off the line is that primary plus its own lift:
+
+\[
+\varphi_n(w)=\varphi_n(0)+R_n^{(1)}(w).
+\]
+
+The partner face is \(\varphi_n(-w)=\varphi_n(0)+R_n^{(1)}(-w)\). Add the two faces and remove the primary twice, once for each face. What remains is the posting:
+
+\[
+R_n^{(2)}(w)=\bigl(\varphi_n(0)+R_n^{(1)}(w)\bigr)+\bigl(\varphi_n(0)+R_n^{(1)}(-w)\bigr)-2\varphi_n(0).
+\]
+
+The defect of that posting is
+
+\[
+R_n^{(2)}(w)-R_n^{(1)}(w)-R_n^{(1)}(-w)=0,
+\]
+
+and the defect of each face against its primary is
+
+\[
+\varphi_n(w)-\varphi_n(0)-R_n^{(1)}(w)=0.
+\]
+
+Both are identities at every latitude. The two lifts are odd partners. Once the second residual is posted against their sum, they cancel as a free surplus. They do not remain as a tail. What the posting keeps is the even piece, \(R_n^{(2)}\). That is the cancellation, and that is the lock of the flux. The flux is not an extra channel beside the faces.
+
+This is the same shape as twistor incidence, and it is not that theorem. A twistor \((\omega^A,\pi_{A'})\) is incident with a point \(x\) when
+
+\[
+\omega^A-i\,x^{AA'}\pi_{A'}=0.
+\]
+
+The spinor is posted against the point and against the ray. The defect is zero on that sphere and not off it, so the point is locked as the sphere of rays that pass. Here the second residual is posted against the first residual and the primary, and the defect is zero at every \(w\). The flux is locked into the account. The posting does not ask the flux to be the zero flux. Vanishing is the further sentence \(R_n^{(2)}=0\), the sphere on the line. Incidence in either writing does not force that sentence.
+
 ## The same difference on the test
 
 The Gaussian does the same thing in the height variable. Definition 8 is already the second residual of \(h\):

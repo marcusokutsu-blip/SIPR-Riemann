@@ -72,15 +72,17 @@ and the defect of each face against its primary is
 \varphi_n(w)-\varphi_n(0)-R_n^{(1)}(w)=0.
 \]
 
-Both are identities at every latitude. The two lifts are odd partners. Once the second residual is posted against their sum, they cancel as a free surplus. They do not remain as a tail. What the posting keeps is the even piece, \(R_n^{(2)}\). That is the cancellation, and that is the lock of the flux. The flux is not an extra channel beside the faces.
+Both are identities at every latitude, inside the linear ledger of the prime weight. The two lifts are odd partners. Once the second residual is posted against their sum, they cancel as a free surplus. What that linear posting keeps is the even piece, \(R_n^{(2)}\).
 
-This is the same shape as twistor incidence, and it is not that theorem. A twistor \((\omega^A,\pi_{A'})\) is incident with a point \(x\) when
+These identities are not a twistor relation. Twistor incidence is quadratic, \(\omega^A=i\,x^{AA'}\pi_{A'}\), a statement about a point in complexified Minkowski space. Riemann’s explicit formula, Hardy’s \(Z\), and the second difference above are linear in the prime weights and in the zeros. Passing the quadratic incidence in as if it were \(R_n^{(2)}\) conflates the two hosts.
+
+The translation already written is Ramanujan’s, not Penrose’s. A mock theta is an incomplete modular face. Zwegers’s shadow completes it. In the residual machine the same step is constitutive, and it is the only step that crosses:
 
 \[
-\omega^A-i\,x^{AA'}\pi_{A'}=0.
+Q_{\mathrm{Klein}}\xrightarrow{\text{mock shadow}} L_{\mathrm{lin}}=\langle v,\tau(v)\rangle_{\mathrm{partner}},
 \]
 
-The spinor is posted against the point and against the ray. The defect is zero on that sphere and not off it, so the point is locked as the sphere of rays that pass. Here the second residual is posted against the first residual and the primary, and the defect is zero at every \(w\). The flux is locked into the account. The posting does not ask the flux to be the zero flux. Vanishing is the further sentence \(R_n^{(2)}=0\), the sphere on the line. Incidence in either writing does not force that sentence.
+under \(s\mapsto 1-s\). The quadratic form stays on the Klein side, with the four-dimensional posting. The shadow is what comes out linear, and only that linear image is allowed to stand next to \(\varphi_n\) and \(R_n^{(2)}\). Ramanujan’s \(\tau(n)\) is not the involution \(\tau\). The shadow does not derive the modular completion, and it does not force \(R_n^{(2)}=0\).
 
 ## The same difference on the test
 

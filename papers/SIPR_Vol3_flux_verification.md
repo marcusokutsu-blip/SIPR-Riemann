@@ -1,0 +1,164 @@
+# Verification of the flux pattern
+
+Marcus Scott Okutsu
+26 December 2026
+
+This note checks the static-flux pattern against the formulas. What is an identity is written as an identity. What is only a shared shape is not promoted to one. The check is for the Quadratic Relativity account and for the Residual Equivalence Network. It is not a proof of the Riemann hypothesis.
+
+## 1. The prime-weight identities
+
+Fix \(n>1\) and \(w\in\mathbb{R}\). Define
+
+\[
+\varphi_n(w)=n^{-1/2}e^{-w\log n}=n^{-1/2-w}.
+\]
+
+Then \(\varphi_n(0)=n^{-1/2}\) and \(\varphi_n(-w)=n^{-1/2+w}\). Set
+
+\[
+R_n^{(1)}(w)=\varphi_n(w)-\varphi_n(0),
+\]
+
+\[
+R_n^{(2)}(w)=\varphi_n(w)+\varphi_n(-w)-2\varphi_n(0).
+\]
+
+**Proposition 1.** \(R_n^{(2)}(w)=n^{-1/2}\cdot 2\bigl(\cosh(w\log n)-1\bigr)\).
+
+*Proof.* \(e^{u}+e^{-u}=2\cosh u\) with \(u=w\log n\), so
+
+\[
+\varphi_n(w)+\varphi_n(-w)-2\varphi_n(0)=n^{-1/2}\bigl(2\cosh u-2\bigr).
+\]
+
+**Proposition 2.** The posting defects vanish at every latitude:
+
+\[
+R_n^{(2)}(w)-R_n^{(1)}(w)-R_n^{(1)}(-w)=0,
+\]
+
+\[
+\varphi_n(w)-\varphi_n(0)-R_n^{(1)}(w)=0.
+\]
+
+*Proof.* Substitute the definitions. Both sides cancel term by term. These are not estimates.
+
+**Proposition 3.** \(R_n^{(2)}(w)=0\) for every \(n>1\) if and only if \(w=0\).
+
+*Proof.* \(\cosh u\ge 1\), with equality if and only if \(u=0\). For \(n>1\), \(\log n>0\), so \(w\log n=0\) if and only if \(w=0\). The factor \(n^{-1/2}\) is positive.
+
+**Proposition 4.** As \(w\to 0\),
+
+\[
+R_n^{(2)}(w)=n^{-1/2}(w\log n)^2+O\bigl(w^4(\log n)^4 n^{-1/2}\bigr).
+\]
+
+*Proof.* \(\cosh u=1+u^2/2+u^4/24+O(u^6)\), so \(2(\cosh u-1)=u^2+u^4/12+O(u^6)\).
+
+**What these propositions do not say.** They hold whether or not a zero sits at real part \(1/2+w\). Proposition 2 is true at every \(w\), including \(w\neq 0\). Naming \(R_n^{(2)}\) the tail does not put that tail under the Gaussian atom, and it does not force \(w=0\).
+
+A direct numerical check of Propositions 1 and 2, on \(n\in\{2,3,5,7,97\}\) and \(w\in\{0,0.01,0.2,0.49\}\), gave a largest absolute gap of \(4.1\times 10^{-16}\), floating-point noise. At \((n,w)=(2,0.01)\) the quadratic term of Proposition 4 reproduces \(R_n^{(2)}\) with relative error \(4.0\times 10^{-6}\).
+
+## 2. Ramanujan’s \(P\) is not the flux
+
+Ramanujan’s series is the normalized holomorphic Eisenstein series of weight 2:
+
+\[
+P(q)=E_2(\tau)=1-24\sum_{k\ge 1}\frac{k\,q^k}{1-q^k},\qquad q=e^{2\pi i\tau},\ \operatorname{Im}\tau>0.
+\]
+
+It is not a modular form. The classical transformation, for the same normalization, is
+
+\[
+E_2(-1/\tau)=\tau^2 E_2(\tau)+\frac{6\tau}{\pi i}.
+\]
+
+The series fails to be modular because the weight-2 lattice sum converges only conditionally: reordering under \(\tau\mapsto -1/\tau\) produces the cocycle \(6\tau/(\pi i)\). The non-holomorphic correction removes that cocycle. With \(y=\operatorname{Im}\tau\),
+
+\[
+E_2^*(\tau)=E_2(\tau)-\frac{3}{\pi y}
+\]
+
+satisfies \(E_2^*(-1/\tau)=\tau^2 E_2^*(\tau)\).
+
+**Proposition 5.** At the fixed point \(\tau=i\),
+
+\[
+E_2(i)=\frac{3}{\pi},\qquad E_2^*(i)=0.
+\]
+
+*Proof of the value, from the transformation.* \(-1/i=i\) and \(i^2=-1\), so \(E_2(i)=-E_2(i)+6/\pi\), hence \(E_2(i)=3/\pi\). Then \(y=1\) gives \(E_2^*(i)=0\). The q-series at \(q=e^{-2\pi}\), forty terms, reproduced \(3/\pi\) to machine precision and gave \(E_2^*(i)=0\).
+
+**Proposition 6 (numerical check of the cocycle).** At \(\tau=2i\), so \(-1/\tau=i/2\),
+
+\[
+E_2(i/2)-\Bigl(-4\,E_2(2i)+\frac{12}{\pi}\Bigr)=0
+\]
+
+to machine precision on the divisor series, and
+
+\[
+E_2^*(i/2)-(-4)\,E_2^*(2i)=0
+\]
+
+to machine precision. Here \(y(\tau)=2\) and \(y(-1/\tau)=1/2\), so both corrections \(3/(\pi y)\) are nonzero. Modularity of \(E_2^*\) holds with the correction kept.
+
+**The distinction.**
+
+| Object | What it is | Vanishes when |
+| --- | --- | --- |
+| \(P=E_2\) | Incomplete holomorphic count (divisor sums) | Nowhere on the upper half-plane |
+| \(3/(\pi y)\) | Even transverse correction; the flux of this lattice sum | Only in the cusp limit \(y\to\infty\) |
+| \(E_2^*\) | The completed form | The law holds at every \(y>0\) |
+| \(R_n^{(2)}(w)\) | Even second difference of one prime weight | For all \(n>1\), only at \(w=0\) |
+
+\(P\) is not \(R_n^{(2)}\). The correction \(3/(\pi y)\) is not \(R_n^{(2)}\). One is a single term in the imaginary part of \(\tau\). The other is a second difference, one for each prime power, in the latitude \(w\). No change of variables in this note identifies them.
+
+## 3. Where the pattern is real, and where it reverses
+
+The shared shape is this and only this.
+
+1. An involution (\(\tau\mapsto -1/\tau\), or \(w\mapsto -w\)) is applied to a count that was not absolutely closed.
+2. The odd or order-dependent surplus is not the remainder that has to be kept.
+3. What has to be kept is even in the transverse coordinate: \(3/(\pi y)\) depends only on \(y\); \(R_n^{(2)}\) is even in \(w\).
+4. A transformation law written without that remainder is false to the object. Discarding \(3/(\pi y)\) leaves \(E_2\), which fails the modular law. Discarding \(R_n^{(2)}\) leaves an account that charges the on-line size and calls it a cancelled tail.
+
+The pattern reverses on the vanishing.
+
+- For \(E_2^*\), the law holds **because the flux is kept**, at every finite \(y>0\). Setting \(3/(\pi y)=0\) returns the non-modular series, except at the cusp, where one has a q-expansion and not a form on the half-plane.
+- For the prime weight, \(R_n^{(2)}(w)=0\) for every \(n>1\) if and only if \(w=0\). That equivalence is Proposition 3. It is not supplied by the modular case. The modular case does not force its own transverse coordinate to the locus where the correction vanishes.
+
+So the sentence “the modular completion forces the flux to zero, therefore the prime-weight flux must vanish” is false. The modular completion forces the flux to be **booked**. The prime-weight identities force the same booking: the tail after the two faces are added is \(R_n^{(2)}\), and the posting defect is zero at every latitude, including off the line.
+
+Weil’s theorem for curves over finite fields, and Deligne’s theorem for the Ramanujan–Petersson bound, do force a location (zeros on the line, coefficients inside the Weil bound). They do it by identifying a counting function with the trace of Frobenius on étale cohomology. That identification is not the identity in Proposition 2, and it is not the cocycle of \(E_2\). Those theorems are the other chart in which a completion has been finished. They are not a derivation of Proposition 3’s vanishing for the Riemann zeta function.
+
+## 4. The Gaussian test
+
+If a test value continues evenly by
+
+\[
+h(\gamma+iw)=h(\gamma-iw)=h(\gamma)\,e^{w^2/(2\delta^2)},
+\]
+
+then
+
+\[
+\Delta(w)=h(\gamma+iw)+h(\gamma-iw)-2h(\gamma)=2h(\gamma)\bigl(e^{w^2/(2\delta^2)}-1\bigr),
+\]
+
+and \(\Delta(w)=0\) if and only if \(w=0\) or \(h(\gamma)=0\). This is the same second-difference shape as \(R_n^{(2)}\), with \(\cosh(w\log n)-1\) replaced by \(e^{w^2/(2\delta^2)}-1\). It names the atom on this test. It does not compare the prime-side sum of \(R_n^{(2)}\) with \(\Delta(w)\). That comparison is a separate sentence, and it is open.
+
+## 5. Ledger
+
+| Sentence | Status |
+| --- | --- |
+| Propositions 1–4 | Proved. Algebra of the weights. |
+| \(E_2^*=E_2-3/(\pi y)\) is modular of weight 2; \(E_2\) is not | Classical. Cocycle checked numerically at \(\tau=2i\). |
+| \(3/(\pi y)\) and \(R_n^{(2)}(w)\) are the same function | False. |
+| \(P\) itself is the flux | False. \(P\) is the incomplete count. The flux is the correction. |
+| Booking the even remainder is required for an honest transformation law | The pattern that survives. |
+| That booking forces \(w=0\) | False. Proposition 2 holds for \(w\neq 0\). |
+| Weil–Deligne is this booking | A finished completion in another chart. Not this identity. |
+| \(T_{\mathrm{flux}}(w)<\Delta(w)\) for \(0<w<1/2\) | Not claimed. Open. |
+
+The kintsugi keeps the booking. It does not keep the vanishing as if the modular law had proved it.

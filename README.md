@@ -2,7 +2,7 @@
 
 Desk copies of the SIPR Volume 3 v6.00 Riemann ledger, the prime-side estimate, and the equations the Critical Bench recomputes.
 
-**Status.** Theorem 20 is Bombieri’s sentence written five ways. The five ways agree, and that agreement is the lock of ξ on ℂ. The lock does not derive the vanishing from a weaker premise. The vanishing is the second residual of the prime weight, the static flux. That flux is Ramanujan’s even correction \(3/(\pi y)\) on the weight-two series \(P\), written on the prime weight as \(R_n^{(2)}\). The writings (sound, light, gravity, the sphere, the undertow, the aeon, the geometric completion) are one posting in different charts. The flux names the tail that remains after the two faces are added. It does not, by itself, sit under the atom. The interior comparison stays open. Four restricted regimes are closed and named in the prime-side ledger. This repository is not a Clay certificate.
+**Status.** Theorem 20 is Bombieri’s sentence written five ways. The five ways agree, and that agreement is the lock of ξ on ℂ. The lock does not derive the vanishing from a weaker premise. The vanishing is the second residual of the prime weight. Ramanujan’s \(P=E_2\) is the incomplete count, not that residual; the flux of the lattice sum is the correction \(3/(\pi y)\), and modularity keeps it at every finite height. The shared pattern is the booking of an even transverse remainder. It is not an identity of the two functions, and it does not force \(w=0\). The interior comparison stays open. Four restricted regimes are closed and named in the prime-side ledger. The direct check is the flux verification. This repository is not a Clay certificate.
 
 The work is for the Quadratic Relativity thesis and for the K-Dropz / REN runtime. A parallel is filed only when both sides are written as formulas. A shared shape is not an identity. No ad hoc closure.
 
@@ -13,7 +13,8 @@ The full index is [papers/README.md](papers/README.md).
 | Note | What it is |
 | --- | --- |
 | [v6.00 lock](papers/SIPR_Vol3_v6_lock.md) | Bombieri’s sentence in five writings, and what v6.00 withdrew |
-| [Static flux](papers/SIPR_Vol3_static_flux.md) | The vanishing as the second residual. It names the tail. It does not bound it (26 December 2026) |
+| [Static flux](papers/SIPR_Vol3_static_flux.md) | The vanishing as the second residual. The booking survives; the vanishing is not transferred (26 December 2026) |
+| [Flux verification](papers/SIPR_Vol3_flux_verification.md) | Propositions 1–4, the \(E_2\) cocycle, and the ledger of what is not an identity |
 | [Referee spine](papers/SIPR_Vol3_referee_spine.md) | The tagged chain a referee can check, ending at the open bound |
 | [Four maps](papers/SIPR_Vol3_four_maps.md) | The Klein group on the quartet. No fifth face |
 | [Step six bound](papers/SIPR_Vol3_step_six_bound.md) | The cell estimate, written as the missing line |

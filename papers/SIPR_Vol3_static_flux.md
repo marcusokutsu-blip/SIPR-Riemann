@@ -78,7 +78,7 @@ The same posting is written in other charts. Twistor incidence posts a spinor ag
 
 ## The writings of the flux
 
-With \(P\) as the static flux, the parallels already given are writings of that flux, not competing hosts.
+The parallels below are charts for the booked remainder. They are not identities with \(R_n^{(2)}\), and \(P\) itself is not the flux. The check of what transfers is the verification note.
 
 - **Sound and light.** The sound is the first residual: the oscillatory lift, the phase \(e^{-i\gamma\log n}\), the tangential motion along the circle. The light is the primary, the on-line weight, the null structure that travels on the cone. The gravity is the second residual: the even remainder after the two faces are added, the cling that does not propagate. Larmor’s non-relativistic power is that cling — the flux left after the beamed null structure is taken off. The three are one posting.
 
@@ -92,11 +92,13 @@ With \(P\) as the static flux, the parallels already given are writings of that 
 
 - **Admittance.** \(Y=1/z\) is the partner face at \(-\Gamma\). The measured shift of the notes off the mean fret is the latitude \(w\). The flux is the reactive cling at that shift. On the line the shift is zero and the flux is zero.
 
-- **Algebraic geometry.** Weil’s proof for curves and Deligne’s proof of the Ramanujan–Petersson bound complete an incomplete count by reading it as the trace of a geometric operator. The point count is the first residual. The cohomology class is the shadow. The forced location of the zeros is the vanishing of the flux. The number-field case is the same posting; the vanishing has not been forced.
+- **Algebraic geometry.** Weil’s proof for curves and Deligne’s proof of the Ramanujan–Petersson bound finish a completion by reading a count as the trace of Frobenius. That is a finished chart. It is not Proposition 2, and it does not force \(R_n^{(2)}=0\).
 
-In every writing the pattern is the same. An incomplete count is posted against its partners. The odd or null surplus cancels. What remains is an even remainder in the transverse coordinate. That remainder is the static flux. It is Ramanujan’s correction \(3/(\pi y)\) on the weight-two lattice sum. It is \(R_n^{(2)}\) on the prime weight. It is the cling after the wave. It is the normal coordinate on the sphere. The labels are the charts. The mechanics are one.
+In every writing the pattern that survives a direct check is the booking, not the vanishing. An incomplete count is posted against its partners. The odd or order-dependent surplus cancels. What remains is an even remainder in the transverse coordinate, and a transformation law that drops that remainder is false to the object.
 
-The vanishing of the flux is the open sentence in the number-field writing. It is not open because the writings disagree. It is open because the constraint that forces the remainder to zero has been written in the function-field and modular cases and has not been forced in the prime-weight case.
+That remainder is not one function written twice. On the weight-two lattice sum it is the correction \(3/(\pi y)\), and Ramanujan’s \(P=E_2\) is the incomplete count, not the correction. The completed series \(E_2^*=E_2-3/(\pi y)\) transforms as a modular form at every finite \(y>0\), with the correction kept. Setting the correction to zero returns the non-modular series. On the prime weight the remainder is \(R_n^{(2)}\). Proposition 2 of the verification note says its posting defect is zero at every latitude, including off the line. The modular law does not force \(w=0\).
+
+The vanishing of \(R_n^{(2)}\) for every \(n>1\) is equivalent to \(w=0\), and that equivalence is not the modular cocycle and not the Weil–Deligne argument. It remains the open sentence in the number-field writing. The check is [SIPR_Vol3_flux_verification.md](SIPR_Vol3_flux_verification.md).
 
 ## The same difference on the test
 

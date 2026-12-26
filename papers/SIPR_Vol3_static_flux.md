@@ -90,6 +90,30 @@ Q_{\mathrm{Klein}}\xrightarrow{\text{mock shadow}} L_{\mathrm{lin}}=\langle v,\t
 
 under \(s\mapsto 1-s\). The quadratic form stays on the Klein side, with the four-dimensional posting. The shadow is what comes out linear, and only that linear image is allowed to stand next to \(\varphi_n\) and \(R_n^{(2)}\). Ramanujan’s \(\tau(n)\) is not the involution \(\tau\). The shadow does not derive the modular completion, and it does not force \(R_n^{(2)}=0\).
 
+## The combination
+
+The quadratic that SIPR posts is the same kind of object Ramanujan wrote as an incomplete series. The linear ledger is what reads the completed form. The two hosts are not the same theorem. They are the same motion.
+
+Ramanujan’s \(Q\) is already completed. It is the weight-four Eisenstein series
+
+\[
+Q(q)=1+240\sum_{k\ge 1}\frac{k^3 q^k}{1-q^k}=E_4(\tau).
+\]
+
+Its coefficients are sums of cubes of divisors. It transforms as a modular form. The series he called \(P\),
+
+\[
+P(q)=1-24\sum_{k\ge 1}\frac{k q^k}{1-q^k},
+\]
+
+does not. It becomes modular of weight two only after the non-holomorphic term \(3/(\pi y)\) is added. That term is the shadow of \(P\). The mock theta functions are the same motion in another weight: a q-series with quadratic exponent \(n^2\), cusp growth of a theta function, not a theta function, completed by Zwegers’s shadow to a harmonic weak Maass form.
+
+SIPR’s residual of the residual is that motion written on the prime weight. The first residual is the lift of one face. The second residual is what remains after the two faces are added and the primary is taken back twice. It is even, it carries no phase, and it is the flux that locks the account. On the Klein side the same step is the quadratic form under the four maps, completed by the constitutive mock shadow to the linear residual \(L_{\mathrm{lin}}\). The quadratic is the incomplete face. The shadow is what lets the linear ledger read it.
+
+Algebraic geometry has already finished this step in the cases it can reach. Weil proved the Riemann hypothesis for curves over finite fields. Deligne proved the Weil conjectures in higher dimension and, with them, the Ramanujan–Petersson bound on the coefficients of cusp forms, including Ramanujan’s \(\tau(n)\). Both proofs complete an incomplete counting function by reading it as the trace of a geometric operator (Frobenius on étale cohomology). The function-field zeta function is the generating function of points on a curve; the geometric completion forces its zeros onto the critical line. That is the other laboratory’s version of the same combination: an incomplete quadratic count, a shadow or a cohomology class that completes it, and a linear object whose zeros sit on a line.
+
+The number-field Riemann hypothesis is not that theorem. The analogies do not derive it. What combines is the motion. The incomplete series (Ramanujan’s \(P\), the mock theta, the SIPR first residual, the point count before cohomology) is posted against its completion (the non-holomorphic term, Zwegers’s shadow, the second residual, Frobenius). The defect of the posting is what the linear side is allowed to read. In every case that has been finished, the linear side sees a form whose zeros or coefficients are constrained. In the number-field case the same posting has been written and the constraint has not been forced.
+
 ## The same difference on the test
 
 The Gaussian does the same thing in the height variable. Definition 8 is already the second residual of \(h\):

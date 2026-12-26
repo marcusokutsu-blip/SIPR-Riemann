@@ -206,7 +206,53 @@ The partner produced by Ramanujan’s inversion is the same term times the weigh
 
 So the inverse bonded pair is the geometric term with the linear separation, product constant, and only after the transverse coordinates are the same coordinate. The quadratic flux stays the web snap. Putting \(\kappa\) on the reciprocal of \(3/(\pi y)\) is not an identity.
 
-## 8. Ledger
+## 9. What the laws close
+
+Re-read by the formulas, not the names. The ansatz, the Uniphics reduction, and the cables contain four laws. None of them is the comparison of the prime-side flux with the atom.
+
+**Law A, inverse face.** On one transverse coordinate \(t>0\),
+
+\[
+\frac{3}{\pi t}\cdot(2t)=\frac{6}{\pi}.
+\]
+
+The geometric term and the linear separation determine each other. Their product does not depend on \(t\). Setting \(t=0\) is not the balance of this law. It sends the geometric face to infinity. The balance, where the two faces are equal, is
+
+\[
+\frac{3}{\pi t}=2t\implies t=\sqrt{\frac{3}{2\pi}}\approx0.691.
+\]
+
+The pure reciprocal pair \(3/(\pi t)\) and \(\pi t/3\) balances at \(t=3/\pi\approx0.955\). Neither fixed point is \(w=0\), and neither is the golden-ratio weight \(1/\varphi\approx0.618\).
+
+**Law B, Uniphics clock.** The density clock is the same inverse face, with energy density in place of \(t\):
+
+\[
+t_{\mathrm{flow}}=\frac{k}{E_d},\qquad k\approx4.64159\times10^{18}\,\mathrm{J\,m^{-3}}.
+\]
+
+The ripple is the relative first residual \(\epsilon=\Delta E_d/E_d\). The dual inverse on a map of order 2 returns it,
+
+\[
+m^{-1}\cdot(m\cdot\epsilon R_0)=\epsilon R_0,
+\]
+
+and the second-order piece \(O(\epsilon^2)\) is what the reduction books. This is the same split as the prime-weight posting: the linear residual is recovered, the quadratic remainder is booked. It holds for small \(\epsilon\neq0\). It does not set \(\epsilon=0\).
+
+**Law C, web snap.** \(\kappa(x,w)=x^{w}+x^{-w}-2\) vanishes for every \(x>1\) if and only if \(w=0\), and its leading term is \((w\log x)^2\). The ansatz uses \(\kappa\) as a floor. A component is emitted into \(\delta a\) only when it exceeds that floor; otherwise it is booked. The floor is a gate. It is not a proof that the coordinate in Law A is zero.
+
+**Law D, the anchor.** The product
+
+\[
+w_{\varphi}\cdot\Delta_{\mathrm{abs}}\cdot f_{\mathrm{BH}}\cdot f_{\mathrm{mem}}\cdot\Theta(\kappa)
+\]
+
+is set equal to the MICROSCOPE scale by defining \(c_{\mathrm{QR}}^{\mathrm{nat}}=2.7\times10^{-15}\). The arithmetic consequence is \(f_{\mathrm{BH}}\cdot f_{\mathrm{mem}}\cdot\Theta(\kappa)\lesssim7.3\times10^{-15}\). The factors \(f_{\mathrm{BH}}\) and \(f_{\mathrm{mem}}\) enter as inequalities, not as values computed from a prime sum. The anchor caps what may be emitted into \(\eta\). It does not compare \(T_{\mathrm{flux}}(w)\) with \(\Delta(w)\).
+
+**The sentence these laws close.** The linear face and the geometric face balance at a finite coordinate. The quadratic remainder is booked rather than emitted. The emitted channel stays inside the laboratory null. That is the Residual Equivalence gate, and it is the Quadratic Relativity equilibrium: the pair is kept, the booked face is not deleted.
+
+**The sentence they do not close.** \(R_n^{(2)}(w)=0\) for every prime power if and only if \(w=0\). Law A balances at a nonzero \(t\). Law B keeps a nonzero ripple. Law C states the equivalence and does not force it. Law D caps an Eötvös ratio. Using the balance law to force the snap to zero would identify two different fixed points.
+
+## 10. Ledger
 
 | Sentence | Status |
 | --- | --- |
@@ -224,5 +270,7 @@ So the inverse bonded pair is the geometric term with the linear separation, pro
 | \(3/(\pi y)\) and \(\pi y/3\) are inverse faces | Identity. Their product is \(1\). |
 | \(3/(\pi t)\) and the linear separation \(2t\) | Identity after one coordinate. Product \(6/\pi\). |
 | \(3/(\pi y)\) and \(\kappa(n,w)\) are that pair | False. The product is not constant. |
+| Laws A–D balance the pair and book the quadratic remainder | The closure the formulas give. Balance at \(t=\sqrt{3/(2\pi)}\), not at \(0\). |
+| Those laws force \(w=0\) | False. The balance and the snap zero are different fixed points. |
 
 The kintsugi keeps the booking. It does not keep the vanishing as if the modular law had proved it.

@@ -439,3 +439,49 @@ export function lockOnC(sigma: number, gamma: number, limit = 4000): LockOnC {
     primeLimit: limit,
   };
 }
+
+/**
+ * One SIPR Aeon. Glue is the sum of the faces: 1 + 1 = 2.
+ * The two unit faces multiply as 1 × 1 = 1.
+ * The excess 2 − 1 = 1 is constant and is the gravity on the neighbors.
+ * The snap past the two primaries is κ. It is zero only at w = 0.
+ * The excess is not the snap.
+ */
+export type AeonWeb = {
+  n: number;
+  w: number;
+  additiveClose: number;
+  multiplicativeClose: number;
+  excess: number;
+  inverseProduct: number;
+  primaries: number;
+  oddScramble: number;
+  remainder: number;
+  dressed: number;
+  bombieriTerm: boolean;
+};
+
+export function aeonWeb(n: number, w: number): AeonWeb {
+  const safeN = n > 1 ? n : 2;
+  const u = w * Math.log(safeN);
+  const face = Math.exp(u);
+  const inv = Math.exp(-u);
+  const inverseProduct = face * inv;
+  const primaries = 2;
+  const remainder = face + inv - primaries;
+  const additiveClose = primaries;
+  const multiplicativeClose = 1;
+  return {
+    n: safeN,
+    w,
+    additiveClose,
+    multiplicativeClose,
+    excess: additiveClose - multiplicativeClose,
+    inverseProduct,
+    primaries,
+    oddScramble: -Math.sinh(u) / Math.sqrt(safeN),
+    remainder,
+    dressed: remainder / Math.sqrt(safeN),
+    bombieriTerm: Math.abs(remainder) < 1e-14,
+  };
+}

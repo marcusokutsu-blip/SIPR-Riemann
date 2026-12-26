@@ -23,6 +23,26 @@ Cancel those. What remains is one known function:
 \kappa(n,w)=2\bigl(\cosh(w\log n)-1\bigr),\qquad R_n^{(2)}(w)=n^{-1/2}\,\kappa(n,w).
 \]
 
+## The excess
+
+The glue is the sum of the faces. It is not the remainder.
+
+Two bonds each sum to \(1\). Additively \(1+1=2\). Multiplicatively the two unit faces close as \(1\times 1=1\). The excess is
+
+\[
+2-1=1.
+\]
+
+That missing \(1\) does not sit inside either bond. It is posted onto the neighbors. That posting is the gravity on the neighbors. It is constant: it does not depend on \(w\), and it is \(1\) on the line and off it.
+
+The snap is the other term. After the two primaries are subtracted,
+
+\[
+\kappa(n,w)=2\bigl(\cosh(w\log n)-1\bigr).
+\]
+
+At \(w=0\) the snap is \(0\) and the excess is still \(1\). At \(n=2\), \(w=0.2\), the snap is \(0.01925\) and the excess is still \(1\). The factoring isolates the snap. It does not turn the excess into the snap, and it does not set the snap to zero.
+
 ## The lock
 
 Bombieri’s sentence is that every non-trivial zero has real part \(1/2\), which is \(w\equiv 0\). Theorem 20 says that sentence is the same sentence as \(R_n^{(2)}\equiv 0\), as \(W[h]=0\), and as \(P\equiv 0\). The web supports the equivalence by exhibiting the term: every other factor is known and has been cancelled, so his sentence is the vanishing of this one known function.
@@ -33,11 +53,14 @@ On the line the remainder is zero. Off the line it is positive. Dragging \(\sigm
 
 The lock panel reports, at the current trial:
 
-- the inverse product (must be \(1\)),
+- the additive close \(1+1=2\), the glue,
+- the multiplicative close \(1\times 1=1\),
+- the excess \(2-1=1\), the gravity on the neighbors,
+- the inverse product on the latitude (must be \(1\)),
 - the odd scramble (cancels with its inverse),
-- the remainder \(\kappa\),
+- the snap \(\kappa\),
 - the dressed flux \(n^{-1/2}\kappa\),
 - the normal and tangent coordinates of \(\Gamma\),
 - the sound on the circle and the static-flux sum.
 
-Zero flux is the line. The posting does not set the flux to zero. A sign change of Hardy’s \(Z\) samples the circle. It does not see the normal remainder.
+The excess stays \(1\) when \(\sigma\) moves. The snap is zero on the line and positive off it. Zero snap is the line. The posting does not set the snap to zero. A sign change of Hardy’s \(Z\) samples the circle. It does not see the normal remainder.

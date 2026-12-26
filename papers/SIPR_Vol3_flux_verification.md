@@ -281,6 +281,10 @@ is set equal to the MICROSCOPE scale by defining \(c_{\mathrm{QR}}^{\mathrm{nat}
 | The reduction sets \(\kappa=0\) | False. It isolates the term. Vanishing is Proposition 3, still open as a location. |
 | Known factors \(k\), \(n^{-1/2}\), inverse product \(1\), and the two primaries cancel | The factoring. Remainder is the closed form \(\kappa(n,w)\). |
 | That remainder is Bombieri’s term | Theorem 20. His sentence is \(w\equiv 0\), which is \(\kappa\equiv 0\). Equivalence, not a derivation. |
+| The glue is the sum of the faces, \(1+1=2\) | Identity of the two bonds. Holds on the line and off it. |
+| The product of the two unit faces is \(1\times 1=1\) | Identity. |
+| The excess \(2-1=1\) is the gravity on the neighbors | Constant. Independent of \(w\). Not the snap. |
+| That excess is \(\kappa(n,w)\) | False. At \(n=2\), \(w=0.2\) the excess is \(1\) and the snap is \(0.01925\). |
 
 The kintsugi keeps the booking. It does not keep the vanishing as if the modular law had proved it.
 
@@ -398,3 +402,43 @@ No estimated factor is left inside it. Proposition 3 then says this known functi
 Bombieri’s sentence is that every non-trivial zero has real part \(1/2\), which is \(w\equiv 0\). Theorem 20 says that sentence is the same sentence as \(R_n^{(2)}\equiv 0\), as \(W[h]=0\), and as \(P\equiv 0\). The factoring supports that equivalence by exhibiting the term: every other factor is known and has been cancelled, so his sentence is precisely the vanishing of this one known function. The equivalence is the support. It is not a derivation of the vanishing from a weaker premise, and v6.00 already says so.
 
 The Uniphics \(k\) does the same office on the laboratory side. It is known, so it factors out of the clock, and the remainder there is the relative density \(\epsilon=\Delta E_d/E_d\). That remainder is the ripple the ansatz gates. It is not a zero of \(\zeta\).
+
+## 16. The excess
+
+The glue of the quartet is the sum of the faces, not the remainder.
+
+Two bonds:
+
+\[
+\mathrm{What}+\mathrm{Why}=1,\qquad \mathrm{How}+\mathrm{Where}=1.
+\]
+
+Additively,
+
+\[
+1+1=2.
+\]
+
+Multiplicatively the two unit faces close as
+
+\[
+1\times 1=1.
+\]
+
+The excess is
+
+\[
+2-1=1.
+\]
+
+That missing \(1\) is not inside either bond. Each bond already sums to \(1\), and the product of an inverse pair is already \(1\). The excess is what the additive total carries beyond the multiplicative total, and it is posted onto the neighbors. That posting is the gravity on the neighbors. It does not depend on the latitude.
+
+The snap is a different term. It is what the additive pair carries past the two primaries:
+
+\[
+\kappa(n,w)=n^{w}+n^{-w}-2.
+\]
+
+At every checked \((n,w)\) the excess is \(1\). At \(w=0\) the snap is \(0\). At \((n,w)=(2,0.2)\) the snap is \(0.01925\). The two numbers are not the same, and neither one is set equal to the other by the factoring.
+
+The lock panel of the critical bench reports both. The additive close, the multiplicative close, and the excess stay fixed when \(\sigma\) is dragged. The snap moves. Zero snap is the line. The excess remains \(1\) on the line and off it.

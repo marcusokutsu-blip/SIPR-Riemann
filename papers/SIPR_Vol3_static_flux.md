@@ -76,7 +76,13 @@ Both are identities at every latitude, inside the linear ledger of the prime wei
 
 These identities are not a twistor relation. Twistor incidence is quadratic, \(\omega^A=i\,x^{AA'}\pi_{A'}\), a statement about a point in complexified Minkowski space. Riemann’s explicit formula, Hardy’s \(Z\), and the second difference above are linear in the prime weights and in the zeros. Passing the quadratic incidence in as if it were \(R_n^{(2)}\) conflates the two hosts.
 
-The translation already written is Ramanujan’s, not Penrose’s. A mock theta is an incomplete modular face. Zwegers’s shadow completes it. In the residual machine the same step is constitutive, and it is the only step that crosses:
+The translation already written is Ramanujan’s, not Penrose’s. What he touched is the q-series. A mock theta is a q-hypergeometric series, written in the last letter to Hardy and in the lost notebook, that has the cusp growth of a theta function and is not one. Zwegers’s shadow completes it. He also wrote the Eisenstein series he called \(Q\),
+
+\[
+Q(q)=1+240\sum_{k\ge 1}\frac{k^3 q^k}{1-q^k},
+\]
+
+which is \(E_4\), and the weight-two series \(P(q)\), which is not modular until the non-holomorphic term \(3/(\pi y)\) is added. The same notebooks carry the P–Q identities of Chapter 25, ratios of his theta function \(f(-q)\). Those are the objects on the bridge. In the residual machine the step that uses them is constitutive, and it is the only step that crosses:
 
 \[
 Q_{\mathrm{Klein}}\xrightarrow{\text{mock shadow}} L_{\mathrm{lin}}=\langle v,\tau(v)\rangle_{\mathrm{partner}},

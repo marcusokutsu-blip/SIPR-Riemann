@@ -6,7 +6,7 @@ The work is for the Quadratic Relativity thesis and for the K-Dropz / REN runtim
 
 | file | what it is |
 | --- | --- |
-| [SIPR_Vol3_static_flux.md](SIPR_Vol3_static_flux.md) | The vanishing is the second residual. The flux names the tail and does not bound it. 26 December 2026 |
+| [SIPR_Vol3_static_flux.md](SIPR_Vol3_static_flux.md) | The vanishing is the second residual. With Ramanujan’s \(P\) as the static flux, the writings are one posting. The flux names the tail and does not bound it. 26 December 2026 |
 | [SIPR_Vol3_v6_lock.md](SIPR_Vol3_v6_lock.md) | What v6.00 locks: Bombieri’s sentence in five writings, and what it withdrew |
 | [SIPR_Vol3_referee_spine.md](SIPR_Vol3_referee_spine.md) | The tagged chain a referee can check, ending at the open bound |
 | [SIPR_Vol3_four_maps.md](SIPR_Vol3_four_maps.md) | The Klein group on the quartet. No fifth face |

@@ -2,7 +2,7 @@
 
 Desk copies of the SIPR Volume 3 v6.00 Riemann ledger, the prime-side estimate, and the equations the Critical Bench recomputes.
 
-**Status.** Theorem 20 is Bombieri’s sentence written five ways. The five ways agree, and that agreement is the lock of ξ on ℂ. The lock does not derive the vanishing from a weaker premise. The vanishing is the second residual of the prime weight, the static flux. The flux names the tail that remains after the two faces are added. It does not, by itself, sit under the atom. The interior comparison stays open. Four restricted regimes are closed and named in the prime-side ledger. This repository is not a Clay certificate.
+**Status.** Theorem 20 is Bombieri’s sentence written five ways. The five ways agree, and that agreement is the lock of ξ on ℂ. The lock does not derive the vanishing from a weaker premise. The vanishing is the second residual of the prime weight, the static flux. That flux is Ramanujan’s even correction \(3/(\pi y)\) on the weight-two series \(P\), written on the prime weight as \(R_n^{(2)}\). The writings (sound, light, gravity, the sphere, the undertow, the aeon, the geometric completion) are one posting in different charts. The flux names the tail that remains after the two faces are added. It does not, by itself, sit under the atom. The interior comparison stays open. Four restricted regimes are closed and named in the prime-side ledger. This repository is not a Clay certificate.
 
 The work is for the Quadratic Relativity thesis and for the K-Dropz / REN runtime. A parallel is filed only when both sides are written as formulas. A shared shape is not an identity. No ad hoc closure.
 

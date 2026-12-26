@@ -1,8 +1,10 @@
 /** Live objects from SIPR Volume 3 v6.00.
  * The lock is ξ as a function on ℂ: Γ = 2ρ − 1, the tangential prime sum,
  * and the normal factor n^{−w} kept apart from that sum.
- * Theorem 20 equates that vanishing with Bombieri. Nothing here forces the vanishing.
- * The elliptic probe is a local a_p. It is not BSD. */
+ * The vanishing is the second residual, the static flux: Ramanujan’s even
+ * correction on the weight-two series P, the cling after the two faces are
+ * added. Theorem 20 equates that vanishing with Bombieri. Nothing here
+ * forces the flux to zero. The elliptic probe is a local a_p. It is not BSD. */
 
 export function deltaT(T: number): number {
   const safe = Math.max(T, 2 * Math.PI + 1);

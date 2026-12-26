@@ -279,6 +279,8 @@ is set equal to the MICROSCOPE scale by defining \(c_{\mathrm{QR}}^{\mathrm{nat}
 | The white-hole rebound deletes the booked flux | False. It is the dual inverse of the same seat. |
 | Inverse pair times its partner cancels; the fixed remainder is \(\kappa\) | The reduction. Product is \(1\); odd scramble sums to \(0\); \(\kappa\) remains. |
 | The reduction sets \(\kappa=0\) | False. It isolates the term. Vanishing is Proposition 3, still open as a location. |
+| Known factors \(k\), \(n^{-1/2}\), inverse product \(1\), and the two primaries cancel | The factoring. Remainder is the closed form \(\kappa(n,w)\). |
+| That remainder is Bombieri’s term | Theorem 20. His sentence is \(w\equiv 0\), which is \(\kappa\equiv 0\). Equivalence, not a derivation. |
 
 The kintsugi keeps the booking. It does not keep the vanishing as if the modular law had proved it.
 
@@ -373,3 +375,26 @@ The same reduction on the geometric bond: \(3/(\pi t)\) times \(\pi t/3\) is \(1
 A direct check on \(n\in\{2,3,5,7,97\}\) and \(w\in\{0,0.01,0.2,0.49,-0.3\}\) gave a largest absolute gap of \(1.8\times10^{-15}\) between the reduced remainder and \(2(\cosh(w\log n)-1)\). At \((n,w)=(2,0.2)\) the remainder is \(0.01925\) and the dressed flux is \(0.01361\).
 
 The reduction finds the remainder. It does not set the remainder to zero. \(\kappa(n,w)=0\) for every \(n>1\) if and only if \(w=0\), which is Proposition 3, and it is not a consequence of the cancellation. The cancellation is what isolates the term. The vanishing of that term is the open sentence.
+
+## 15. The known factors, and Bombieri’s term
+
+The factoring is in support of Bombieri’s sentence. It is not a separate account.
+
+The factors that enter the reduction are known before any latitude is chosen.
+
+- The clock constant of the Uniphics flow is a fixed number, \(k\approx4.64159\times10^{18}\,\mathrm{J\,m^{-3}}\). The face \(t_{\mathrm{flow}}=k/E_d\) is that known scale over the density. Factoring \(k\) out leaves \(1/E_d\).
+- The inverse product on the latitude is \(n^{w}\cdot n^{-w}=1\), known for every \(n\) and every \(w\).
+- The on-line weight is \(n^{-1/2}\), known for each prime power.
+- The two primaries subtracted in the second posting are \(2\), known.
+
+Cancel those. The odd scramble sums with its inverse to zero and cancels. What remains is a function of one variable, and the function is known in closed form:
+
+\[
+\kappa(n,w)=2\bigl(\cosh(w\log n)-1\bigr),\qquad R_n^{(2)}(w)=n^{-1/2}\,\kappa(n,w).
+\]
+
+No estimated factor is left inside it. Proposition 3 then says this known function vanishes for every \(n>1\) if and only if \(w=0\).
+
+Bombieri’s sentence is that every non-trivial zero has real part \(1/2\), which is \(w\equiv 0\). Theorem 20 says that sentence is the same sentence as \(R_n^{(2)}\equiv 0\), as \(W[h]=0\), and as \(P\equiv 0\). The factoring supports that equivalence by exhibiting the term: every other factor is known and has been cancelled, so his sentence is precisely the vanishing of this one known function. The equivalence is the support. It is not a derivation of the vanishing from a weaker premise, and v6.00 already says so.
+
+The Uniphics \(k\) does the same office on the laboratory side. It is known, so it factors out of the clock, and the remainder there is the relative density \(\epsilon=\Delta E_d/E_d\). That remainder is the ripple the ansatz gates. It is not a zero of \(\zeta\).

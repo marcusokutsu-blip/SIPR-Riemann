@@ -2,7 +2,7 @@
 
 Desk copies of the SIPR Volume 3 v6.00 Riemann ledger, the prime-side estimate, and the equations the Critical Bench recomputes.
 
-**Status.** This repository is not a Clay certificate and does not contain a proof of the Riemann hypothesis. Theorem 20 of v6.00 is an equivalence. The interior strip \(0<w<1/2\) at every height, on the discrete prime-error term, remains open. Four restricted regimes are closed and named in the prime-side ledger.
+**Status.** Theorem 20 is Bombieri’s sentence written five ways. The five ways agree, and that agreement is the lock of ξ on ℂ. The lock does not derive the vanishing from a weaker premise. The vanishing is the second residual of the prime weight, the static flux. The flux names the tail that remains after the two faces are added. It does not, by itself, sit under the atom. The interior comparison stays open. Four restricted regimes are closed and named in the prime-side ledger. This repository is not a Clay certificate.
 
 The work is for the Quadratic Relativity thesis and for the K-Dropz / REN runtime. A parallel is filed only when both sides are written as formulas. A shared shape is not an identity. No ad hoc closure.
 
@@ -12,7 +12,8 @@ The full index is [papers/README.md](papers/README.md).
 
 | Note | What it is |
 | --- | --- |
-| [v6.00 lock](papers/SIPR_Vol3_v6_lock.md) | What v6.00 locks: an equivalence, and what it withdrew |
+| [v6.00 lock](papers/SIPR_Vol3_v6_lock.md) | Bombieri’s sentence in five writings, and what v6.00 withdrew |
+| [Static flux](papers/SIPR_Vol3_static_flux.md) | The vanishing as the second residual. It names the tail. It does not bound it (26 December 2026) |
 | [Referee spine](papers/SIPR_Vol3_referee_spine.md) | The tagged chain a referee can check, ending at the open bound |
 | [Four maps](papers/SIPR_Vol3_four_maps.md) | The Klein group on the quartet. No fifth face |
 | [Step six bound](papers/SIPR_Vol3_step_six_bound.md) | The cell estimate, written as the missing line |
@@ -26,7 +27,7 @@ The full index is [papers/README.md](papers/README.md).
 
 ## Equations
 
-[bench/sipr-math.ts](bench/sipr-math.ts) is the TypeScript module the bench runs. It includes the Riemann–Siegel θ and Hardy Z functions, sign-change scanning, the Gaussian atom, the far-tail envelope, the truncated prime side, the four maps, and an elliptic-curve local probe. Its header states that nothing in it proves RH or BSD.
+[bench/sipr-math.ts](bench/sipr-math.ts) is the TypeScript module the bench runs. It locks a trial point of ξ on ℂ: the chart Γ, the tangential prime sum, and the static flux \(R^{(2)}\). It also carries Hardy’s Z on the line, the Gaussian atom, the envelope ratio, the four maps, and a local elliptic probe. Hardy’s Z is the restriction to the line, not the lock. The elliptic probe is a local trace, not BSD. Nothing in the module forces \(w=0\).
 
 ## Layout
 

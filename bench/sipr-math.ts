@@ -1,5 +1,8 @@
-/** Live objects from SIPR Volume 3 v6.00, plus hardened numerical guards
- * and an elliptic-curve / BSD local probe. Nothing here proves RH or BSD. */
+/** Live objects from SIPR Volume 3 v6.00.
+ * The lock is ξ as a function on ℂ: Γ = 2ρ − 1, the tangential prime sum,
+ * and the normal factor n^{−w} kept apart from that sum.
+ * Theorem 20 equates that vanishing with Bombieri. Nothing here forces the vanishing.
+ * The elliptic probe is a local a_p. It is not BSD. */
 
 export function deltaT(T: number): number {
   const safe = Math.max(T, 2 * Math.PI + 1);
@@ -327,5 +330,110 @@ export function bsdLocalProbe(
     traceWeightedSum,
     maxNormalizedTrace,
     twistParityProxy,
+  };
+}
+
+/**
+ * Prime weight at latitude w: φ(w) = n^{−1/2} e^{−w log n}.
+ * The first residual is the lift off the line, φ(w) − φ(0).
+ * The two faces add to the second residual, which is even and carries no phase:
+ * R^{(2)}(n,w) = φ(w) + φ(−w) − 2φ(0) = n^{−1/2} · 2 (cosh(w log n) − 1).
+ * This is the static flux of that prime. It is zero for every n precisely when w = 0.
+ */
+export function staticFlux(n: number, w: number): number {
+  if (!(n > 1) || !Number.isFinite(w)) return 0;
+  if (w === 0) return 0;
+  const y = w * Math.log(n);
+  return 2 * (Math.cosh(y) - 1) / Math.sqrt(n);
+}
+
+/** Gaussian-weighted sum of the static flux. The phase is not in this sum. */
+export function fluxSum(w: number, T: number, limit = 4000): number {
+  const height = Math.max(Math.abs(T), 2 * Math.PI + 1);
+  const d2 = deltaT(height) ** 2;
+  const primes = ensurePrimesUpTo(limit);
+  const end = upperBoundPrimeIndex(primes, limit);
+  let sum = 0;
+  for (let i = 0; i < end; i++) {
+    const p = primes[i];
+    const logp = Math.log(p);
+    let pk = p;
+    while (pk <= limit) {
+      const ln = Math.log(pk);
+      const gauss = Math.exp((-d2 * ln * ln) / 2);
+      if (gauss < 1e-15) break;
+      sum += logp * gauss * staticFlux(pk, w);
+      if (pk > limit / p) break;
+      pk *= p;
+    }
+  }
+  return sum;
+}
+
+/**
+ * The lock of ξ on ℂ at one trial point ρ = σ + iγ.
+ * Re Γ is normal to the critical line. Im Γ is tangent to it.
+ * The sound uses the phase on the line. The factor n^{−w} is not part of that sum.
+ */
+export type LockOnC = {
+  sigma: number;
+  gamma: number;
+  normal: number;
+  tangent: number;
+  partnerNormal: number;
+  partnerTangent: number;
+  soundCos: number;
+  soundSin: number;
+  dressedCos: number;
+  dressedSin: number;
+  onCircle: boolean;
+  primeLimit: number;
+};
+
+export function lockOnC(sigma: number, gamma: number, limit = 4000): LockOnC {
+  const w = Math.abs(sigma - 0.5);
+  const height = Math.max(Math.abs(gamma), 2 * Math.PI + 1);
+  const d2 = deltaT(height) ** 2;
+  const primes = ensurePrimesUpTo(limit);
+  const end = upperBoundPrimeIndex(primes, limit);
+  let soundCos = 0;
+  let soundSin = 0;
+  let dressedCos = 0;
+  let dressedSin = 0;
+  for (let i = 0; i < end; i++) {
+    const p = primes[i];
+    const logp = Math.log(p);
+    let pk = p;
+    while (pk <= limit) {
+      const ln = Math.log(pk);
+      const gauss = Math.exp((-d2 * ln * ln) / 2);
+      if (gauss < 1e-15) break;
+      const base = (logp / Math.sqrt(pk)) * gauss;
+      const phase = gamma * ln;
+      const c = Math.cos(phase);
+      const s = Math.sin(phase);
+      soundCos += base * c;
+      soundSin += base * s;
+      const dress = Math.exp(-w * ln);
+      dressedCos += base * dress * c;
+      dressedSin += base * dress * s;
+      if (pk > limit / p) break;
+      pk *= p;
+    }
+  }
+  const normal = 2 * sigma - 1;
+  return {
+    sigma,
+    gamma,
+    normal,
+    tangent: 2 * gamma,
+    partnerNormal: -normal,
+    partnerTangent: -2 * gamma,
+    soundCos,
+    soundSin,
+    dressedCos,
+    dressedSin,
+    onCircle: w < 1e-9,
+    primeLimit: limit,
   };
 }

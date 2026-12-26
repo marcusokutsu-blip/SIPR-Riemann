@@ -16,6 +16,8 @@ P(T) counts off-line pairs in the window 0 < Im ρ ≤ T, through
 
 An equivalence says the five sentences stand or fall together. It does not derive any one of them from the analytic properties of ξ alone. v6.00 says this. The status table moves the older forcing arguments off the Clay path.
 
+The vanishing those five sentences share is the second residual, written in [the static flux](SIPR_Vol3_static_flux.md). It is an identity of the weights. It is not a proof that the flux sits under the atom.
+
 ## Dictionary that has to stay fixed
 
 - A non-trivial zero is a zero of ζ that is not a negative even integer. It lies in the strip 0 < Re ρ < 1.

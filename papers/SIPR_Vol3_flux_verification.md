@@ -277,6 +277,8 @@ is set equal to the MICROSCOPE scale by defining \(c_{\mathrm{QR}}^{\mathrm{nat}
 | The odd scramble inverts under \(w\mapsto -w\); the flux is the unique fixed piece | Proposition 5. \(R_n^{(2)}=R_n^{(1)}(w)+R_n^{(1)}(-w)\). |
 | That flux is the anti-self-dual Weyl spinor | Not an identity. Penrose’s googly problem stays a host statement. |
 | The white-hole rebound deletes the booked flux | False. It is the dual inverse of the same seat. |
+| Inverse pair times its partner cancels; the fixed remainder is \(\kappa\) | The reduction. Product is \(1\); odd scramble sums to \(0\); \(\kappa\) remains. |
+| The reduction sets \(\kappa=0\) | False. It isolates the term. Vanishing is Proposition 3, still open as a location. |
 
 The kintsugi keeps the booking. It does not keep the vanishing as if the modular law had proved it.
 
@@ -335,3 +337,39 @@ So the flux is not a second scramble, and it is not a fifth face. It is the one 
 Penrose’s twistor incidence writes one null sphere, one helicity. The googly problem is the missing inverse helicity in that geometry. The Weyl curvature hypothesis says the initial singularity is not scrambled and a black-hole singularity is. Those are host statements. They are not an identity between a Weyl spinor and \(R_n^{(2)}\). The parallel that the formulas do close is the uniqueness: once both odd faces are posted, one even term remains, and the inverse law holds if and only if that term is kept. Drop it and the two faces do not return the primaries. Keep it and the defect is zero at every latitude, including off the line.
 
 This does not set \(w=0\). The center of the cell is where the flux vanishes. The seat books the flux where it does not.
+
+## 14. The reduction
+
+The inverse is the cancellation. Write every factor, pair each with its inverse, and subtract. What has no partner is the remainder.
+
+At a prime power \(n>1\) and a latitude \(w\), the multiplicative face and its inverse are
+
+\[
+n^{w},\qquad n^{-w},\qquad n^{w}\cdot n^{-w}=1.
+\]
+
+Their sum is not \(1\). It is
+
+\[
+n^{w}+n^{-w}=2\cosh(w\log n).
+\]
+
+The on-line account has already been charged once for each face, so the two primaries are subtracted:
+
+\[
+n^{w}+n^{-w}-2=2\bigl(\cosh(w\log n)-1\bigr)=\kappa(n,w).
+\]
+
+Dress by the on-line weight:
+
+\[
+R_n^{(2)}(w)=n^{-1/2}\,\kappa(n,w).
+\]
+
+That is the whole reduction. The product of each inverse pair is \(1\) and drops out. The two primaries drop out. The odd scramble \(S_n(w)\) sums with \(S_n(-w)\) to zero and drops out. The single term that is fixed by \(w\mapsto -w\), and therefore cannot be cancelled by its partner, is \(\kappa\).
+
+The same reduction on the geometric bond: \(3/(\pi t)\) times \(\pi t/3\) is \(1\), and that pair drops out. It does not produce \(\kappa\). The geometric inverse cancels a scale. The latitude inverse cancels the odd scramble. Only the second posting leaves a remainder.
+
+A direct check on \(n\in\{2,3,5,7,97\}\) and \(w\in\{0,0.01,0.2,0.49,-0.3\}\) gave a largest absolute gap of \(1.8\times10^{-15}\) between the reduced remainder and \(2(\cosh(w\log n)-1)\). At \((n,w)=(2,0.2)\) the remainder is \(0.01925\) and the dressed flux is \(0.01361\).
+
+The reduction finds the remainder. It does not set the remainder to zero. \(\kappa(n,w)=0\) for every \(n>1\) if and only if \(w=0\), which is Proposition 3, and it is not a consequence of the cancellation. The cancellation is what isolates the term. The vanishing of that term is the open sentence.

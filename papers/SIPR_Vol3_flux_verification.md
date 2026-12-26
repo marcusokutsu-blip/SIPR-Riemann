@@ -148,7 +148,33 @@ then
 
 and \(\Delta(w)=0\) if and only if \(w=0\) or \(h(\gamma)=0\). This is the same second-difference shape as \(R_n^{(2)}\), with \(\cosh(w\log n)-1\) replaced by \(e^{w^2/(2\delta^2)}-1\). It names the atom on this test. It does not compare the prime-side sum of \(R_n^{(2)}\) with \(\Delta(w)\). That comparison is a separate sentence, and it is open.
 
-## 5. Ledger
+## 5. Klein closure is not Ramanujan’s modular law
+
+\[
+\kappa(x,w)=x^{w}+x^{-w}-2.
+\]
+
+At a prime power \(n\) the second residual is that snap dressed by the on-line weight:
+
+\[
+R_n^{(2)}(w)=n^{-1/2}\,\kappa(n,w),
+\]
+
+because \(n^{w}+n^{-w}-2=2\bigl(\cosh(w\log n)-1\bigr)\). This is an equality of formulas, not a parallel. The flux on the prime weight is the web snap.
+
+The leading term is quadratic because the snap is a second posting. Expand \(x^{w}=e^{w\log x}\):
+
+\[
+\kappa(x,w)=(w\log x)^2+O(w^4(\log x)^4).
+\]
+
+Face plus partner, minus the primary twice, starts at order \(w^2\). That is the quadratic remainder. A string worldsheet would have returned this account to \(\mathrm{SL}_2(\mathbb{Z})\) acting on one modulus, which is Ramanujan’s geometry. The web does not. Its group is the Klein group \(\mathcal{K}=\{id,C,\tau,\tau C\}\), and the field value on the web is the sum over those four faces. There is no fifth face and no worldsheet modulus.
+
+Ramanujan’s closure is a different group and a different remainder. \(E_2^*\) transforms under \(\tau\mapsto -1/\tau\) because the correction \(3/(\pi y)\) cancels a weight-2 cocycle. That correction is linear in \(1/y\). It is not \(\kappa(n,w)\), and it is not quadratic in a latitude. His \(P\) accounts for the geometry of one lattice. It does not account for a second posting across a Klein web.
+
+So the flux is closed under the web, and it is closed because the quadratic snap is kept in the ledger. It is not modular in Ramanujan’s sense. Using his word for the Klein law imports the group he was using, which is the geometry this account is not using. Proposition 2 is the web law: the posting defect is zero at every latitude precisely when \(\kappa\) is booked. Drop \(\kappa\) and the two faces do not return the primaries. Nothing in that sentence puts \(R_n^{(2)}\) under \(\mathrm{SL}_2(\mathbb{Z})\), and nothing in it forces \(w=0\).
+
+## 6. Ledger
 
 | Sentence | Status |
 | --- | --- |
@@ -159,6 +185,9 @@ and \(\Delta(w)=0\) if and only if \(w=0\) or \(h(\gamma)=0\). This is the same 
 | Booking the even remainder is required for an honest transformation law | The pattern that survives. |
 | That booking forces \(w=0\) | False. Proposition 2 holds for \(w\neq 0\). |
 | Weil–Deligne is this booking | A finished completion in another chart. Not this identity. |
+| Booking \(\kappa(n,w)=n^{w}+n^{-w}-2\) closes the Klein posting | Proved. It is \(R_n^{(2)}\) times \(n^{1/2}\). The web snap of 27 November 2026. |
+| That closure is Ramanujan’s modular law | False. His group is \(\mathrm{SL}_2(\mathbb{Z})\); his correction is \(3/(\pi y)\). |
+| The quadratic order is why the correction is \(\kappa\) and not \(3/(\pi y)\) | The expansion. A second posting starts at \(w^2\). |
 | \(T_{\mathrm{flux}}(w)<\Delta(w)\) for \(0<w<1/2\) | Not claimed. Open. |
 
 The kintsugi keeps the booking. It does not keep the vanishing as if the modular law had proved it.

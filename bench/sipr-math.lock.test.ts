@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { lockOnC, staticFlux } from "./sipr-math.ts";
+import { aeonWeb, lockOnC, signChanges, staticFlux, SCHEMA_VERSION } from "./sipr-math.ts";
 
 function phi(n: number, w: number): number {
   return n ** -0.5 * Math.exp(-w * Math.log(n));
@@ -30,7 +30,23 @@ test("the second residual is the sum of the two lifts and vanishes only at w = 0
   assert.ok(staticFlux(n, w) > 0);
 });
 
-import { aeonWeb } from "./sipr-math.ts";
+test("a tiny latitude is not the line, even when a raw exponential would underflow", () => {
+  const tiny = aeonWeb(2, 1e-9);
+  assert.equal(tiny.bombieriTerm, false);
+  assert.equal(tiny.inverseProduct, 1);
+  assert.equal(tiny.excess, 1);
+  assert.ok(tiny.remainder > 0);
+  assert.equal(tiny.remainderUnderflow, false);
+});
+
+test("a numeric step and a named step return ordinates, not objects", () => {
+  assert.equal(SCHEMA_VERSION, "sipr-v3-v6.00-ledger-1");
+  const byNumber = signChanges(14, 25, 0.05);
+  const byName = signChanges(14, 25, { step: 0.05 });
+  assert.ok(byNumber.length > 0);
+  assert.equal(byNumber.length, byName.length);
+  assert.equal(typeof byNumber[0], "number");
+});
 
 test("one Aeon: the excess is the missing 1, and the snap is not that excess", () => {
   const on = aeonWeb(2, 0);

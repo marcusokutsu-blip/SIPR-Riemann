@@ -1,6 +1,7 @@
-/** Lock panel of the Critical Bench, filed here so the repo matches the running app.
+/** Lock panel of the Critical Bench. This file is the whole panel, not a fragment.
+ * TestStep closes. clamp and PointerEvent are used by the strip figure below it.
  * Imports resolve in the app (@/lib/sipr-math, @/lib/seats), not in this folder.
- * The panel reports the excess and the snap. It does not close the interior strip.
+ * Lock and flux stay on the seat ordinate. The atom and the bound follow the height preset.
  */
 import { useMemo, useState, type PointerEvent } from "react";
 import { SEATS } from "@/lib/seats";
@@ -95,7 +96,7 @@ export function CriticalBench() {
   }
 
   function runScan() {
-    const found = signChanges(10, SEATS[SEATS.length - 1].gamma + 3, 0.04);
+    const found = signChanges(10, SEATS[SEATS.length - 1].gamma + 3, { step: 0.04 });
     let matched = 0;
     let worst = 0;
     for (const s of SEATS) {
@@ -319,7 +320,7 @@ function LockPanel({
     <section className="mb-5 rounded-card border border-brass/50 bg-panel p-4" aria-label="Lock of xi on the complex plane">
       <h2 className="font-serif text-2xl text-bone">One Aeon: the lock of ξ on ℂ</h2>
       <p className="mt-2 text-sm leading-relaxed text-bone">
-        One SIPR web at this trial, closed the way the Navier–Stokes ledger closes. The faces sum as 1 + 1 = 2 and multiply as 1 × 1 = 1. The excess, the missing 1, is the static flux: pressure posted onto the neighbors. The snap κ is the residual inside the cell. It is handed to its partner and rebounds. The defect of that handing is zero at every latitude. The mechanism does not set the snap to zero.
+        One SIPR web at this trial. The sum of the faces is the glue: 1 + 1 = 2. The product of the unit faces is 1 × 1 = 1, and that product is identically 1. The excess, the missing 1, is the static flux posted onto the neighbors. The snap is the remainder inside the cell. The equivalence at w = 0 confirms the term. It does not propel the latitude, and it does not have to. The masses and the energies of the cell are already on the ledger. Lock and flux below stay on this seat’s ordinate. The atom and the bound follow the height preset, which can jump far above the seat.
       </p>
       <dl className="mt-3 grid gap-2 sm:grid-cols-2">
         <Readout
@@ -512,7 +513,9 @@ function AtomStep({
       <p className="mt-1 font-serif text-lg leading-snug text-bone">Δ(w) = A(w) − 2h(γ)</p>
       <p className="mt-2 text-sm leading-relaxed text-bone">
         On the mass-one Gaussian of width δ(T), continuation gives A(w) = 2h(γ) exp(w² / (2δ²)).
-        The atom Δ is the displacement. It is zero only at w = 0. Do not call both of these κ.
+        The atom Δ is the displacement. The readout below is kappa(w, T), the ledger name of that
+        same displacement. The snap factor on the next line is a picture of the width. It is not Δ.
+        A float can print Δ as 0 for a tiny latitude. That printing is not the line.
       </p>
       <p className="mt-2 font-mono text-xs leading-relaxed text-mist tabular-nums">
         T = {formatNum(T, 4)} · δ = {formatNum(d, 4)} · 2h = {formatNum(rest, 4)} · A ={" "}

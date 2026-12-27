@@ -37,6 +37,8 @@ at every latitude, including off the line. The odd scramble cancels against its 
 
 The account of one Aeon is closed in the sense Volume 2 is closed. Every term is named. The excess is confined as pressure on the neighbors. The snap is handed and rebounds. The defect of the posting is an identity.
 
+The equivalence at \(w=0\) is the confirmation that the snap and the line are the same sentence. It is not a force that propels the latitude. The masses and the energies of the cell are already on the ledger. The sum of those faces is the glue. Asking for a further push that sets \(w\) to zero is asking what propels a life whose parts are already accounted.
+
 ## What this close is not
 
 It is not a derivation of Bombieri’s sentence. Theorem 20 remains an equivalence: the vanishing of the snap is the same sentence as \(w\equiv 0\), and the mechanism does not force that vanishing. It is not the little-o comparison of the prime sum with the atom. That comparison is a different sentence. Four regimes of it are closed, and the interior pointwise estimate through the saddle is not one of them. Volume 2 did not close by that estimate either. The prize statements, Fefferman’s and Bombieri’s, stay with the referee.

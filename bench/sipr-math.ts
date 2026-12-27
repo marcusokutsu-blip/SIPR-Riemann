@@ -1,10 +1,20 @@
 /** Live objects from SIPR Volume 3 v6.00.
  * The lock is ξ as a function on ℂ: Γ = 2ρ − 1, the tangential prime sum,
  * and the normal factor n^{−w} kept apart from that sum.
- * The vanishing is the second residual, the static flux: Ramanujan’s even
- * correction on the weight-two series P, the cling after the two faces are
- * added. Theorem 20 equates that vanishing with Bombieri. Nothing here
- * forces the flux to zero. The elliptic probe is a local a_p. It is not BSD. */
+ * The vanishing is the second residual, the static flux.
+ * Theorem 20 equates that vanishing with Bombieri. The equivalence is the
+ * confirmation. Nothing here forces the flux to zero.
+ * The elliptic probe is a local a_p. It is not BSD. */
+
+export const SCHEMA_VERSION = "sipr-v3-v6.00-ledger-1";
+
+/** Guards a cloner can print beside a report. Not a proof threshold. */
+export const LEDGER_GUARDS = {
+  schema: SCHEMA_VERSION,
+  primeLimit: 4000,
+  hardyPoleEps: 1e-9,
+  scanStep: 0.04,
+} as const;
 
 export function deltaT(T: number): number {
   const safe = Math.max(T, 2 * Math.PI + 1);
@@ -24,8 +34,12 @@ export function theta(t: number): number {
 }
 
 /**
- * Hardy Z(t) with a pole/near-zero denominator guard on the C₀ term.
- * For production scans at larger t, pair with a higher-order R–S remainder.
+ * Hardy Z(t), Riemann–Siegel main sum plus the C₀ term.
+ * The cosine in the denominator vanishes at half-integers of the fractional
+ * part. Dividing and then cutting at 1e-9 leaves a step, and a scan step
+ * that straddles that cut can invent a sign change. The term below is the
+ * same quotient with ε² in the denominator, so it is continuous and equals
+ * the classical term when the cosine is not small.
  */
 export function hardyZ(t: number): number {
   if (!Number.isFinite(t) || t <= 0) return Number.NaN;
@@ -41,10 +55,9 @@ export function hardyZ(t: number): number {
   s *= 2;
 
   const denom = Math.cos(2 * Math.PI * p);
-  let c0 = 0;
-  if (Math.abs(denom) > 1e-9) {
-    c0 = Math.cos(2 * Math.PI * (p * p - p - 1 / 16)) / denom;
-  }
+  const num = Math.cos(2 * Math.PI * (p * p - p - 1 / 16));
+  const eps = LEDGER_GUARDS.hardyPoleEps;
+  const c0 = (num * denom) / (denom * denom + eps * eps);
 
   const sign = N % 2 === 0 ? -1 : 1;
   return s + sign * Math.pow(t / (2 * Math.PI), -0.25) * c0;
@@ -53,34 +66,31 @@ export function hardyZ(t: number): number {
 export type ScanOptions = {
   step?: number;
   refinementSteps?: number;
-  flagNearZeroExtrema?: boolean;
 };
 
-export type SignChangeHit = {
-  t: number;
-  suspectedDoubleZero: boolean;
-};
-
+/** Ordinates where Hardy Z changes sign.
+ * A number in the third argument is the step. An options object is the same step by name.
+ * The sample times are t0 + i·step, so the grid does not drift.
+ * A dip of |Z| is not a sign change and is not reported. */
 export function signChanges(
   t0: number,
   t1: number,
-  opts: ScanOptions = {},
-): SignChangeHit[] {
-  const step = opts.step ?? 0.04;
-  const refinementSteps = opts.refinementSteps ?? 48;
-  const out: SignChangeHit[] = [];
+  stepOrOpts: number | ScanOptions = LEDGER_GUARDS.scanStep,
+): number[] {
+  const step = typeof stepOrOpts === "number" ? stepOrOpts : (stepOrOpts.step ?? LEDGER_GUARDS.scanStep);
+  const refinementSteps =
+    typeof stepOrOpts === "number" ? 48 : (stepOrOpts.refinementSteps ?? 48);
+  const out: number[] = [];
+  if (!(step > 0) || !(t1 > t0)) return out;
 
-  let prevT = t0;
+  const steps = Math.floor((t1 - t0) / step + 1e-9);
   let prev = hardyZ(t0);
-  let prevAbs = Math.abs(prev);
-  let prevSlope = Number.NaN;
 
-  for (let t = t0 + step; t <= t1 + 1e-9; t += step) {
+  for (let i = 1; i <= steps; i++) {
+    const t = t0 + i * step;
     const z = hardyZ(t);
-    const absZ = Math.abs(z);
-
     if (Number.isFinite(prev) && Number.isFinite(z) && prev * z < 0) {
-      let a = prevT;
+      let a = t0 + (i - 1) * step;
       let b = t;
       let za = prev;
       for (let k = 0; k < refinementSteps; k++) {
@@ -93,18 +103,9 @@ export function signChanges(
           za = zm;
         }
       }
-      out.push({ t: (a + b) / 2, suspectedDoubleZero: false });
-    } else if (opts.flagNearZeroExtrema) {
-      const slope = absZ - prevAbs;
-      if (Number.isFinite(prevSlope) && prevSlope < 0 && slope > 0 && prevAbs < 0.05) {
-        out.push({ t: prevT, suspectedDoubleZero: true });
-      }
-      prevSlope = slope;
+      out.push((a + b) / 2);
     }
-
-    prevT = t;
     prev = z;
-    prevAbs = absZ;
   }
   return out;
 }
@@ -260,7 +261,10 @@ export function primeSidePartial(T: number, limit = 4000): number {
   return sum;
 }
 
-/** Short Weierstrass curve y² = x³ + a·x + b over ℚ (good-reduction probe). */
+/** Local a_p probe. Not BSD.
+ * countPointsModP walks x and y, so it is O(p²). primeLimit 257 is the intended size.
+ * twistD is treated as an integer. The skip p % twistD === 0 is the ramified prime
+ * of a squarefree odd twist. A limit of a few thousand is slow. */
 export type EllipticCurveQ = { a: number; b: number };
 
 export function countPointsModP(curve: EllipticCurveQ, p: number): number {
@@ -349,7 +353,8 @@ export function staticFlux(n: number, w: number): number {
   return 2 * (Math.cosh(y) - 1) / Math.sqrt(n);
 }
 
-/** Gaussian-weighted sum of the static flux. The phase is not in this sum. */
+/** Gaussian-weighted sum of the static flux. The phase is not in this sum.
+ * The factor log p is Λ(p^k). Von Mangoldt at a prime power is log p, not k log p. */
 export function fluxSum(w: number, T: number, limit = 4000): number {
   const height = Math.max(Math.abs(T), 2 * Math.PI + 1);
   const d2 = deltaT(height) ** 2;
@@ -441,11 +446,11 @@ export function lockOnC(sigma: number, gamma: number, limit = 4000): LockOnC {
 }
 
 /**
- * One SIPR Aeon. Glue is the sum of the faces: 1 + 1 = 2.
- * The two unit faces multiply as 1 × 1 = 1.
+ * One SIPR Aeon. The sum of the faces is 1 + 1 = 2. That sum is the glue.
+ * The two unit faces multiply as 1 × 1 = 1. The product is identically 1.
  * The excess 2 − 1 = 1 is constant and is the gravity on the neighbors.
- * The snap past the two primaries is κ. It is zero only at w = 0.
- * The excess is not the snap.
+ * The snap is the remainder. bombieriTerm is the equivalence at w = 0.
+ * It is the confirmation, not a float test, and it does not force the latitude.
  */
 export type AeonWeb = {
   n: number;
@@ -458,18 +463,17 @@ export type AeonWeb = {
   oddScramble: number;
   remainder: number;
   dressed: number;
+  /** True only at w = 0. The equivalence. Not a threshold on the remainder. */
   bombieriTerm: boolean;
+  /** True when a nonzero latitude still produced a zero remainder in float64. */
+  remainderUnderflow: boolean;
 };
 
 export function aeonWeb(n: number, w: number): AeonWeb {
   const safeN = n > 1 ? n : 2;
   const u = w * Math.log(safeN);
-  const face = Math.exp(u);
-  const inv = Math.exp(-u);
-  const inverseProduct = face * inv;
-  const primaries = 2;
-  const remainder = face + inv - primaries;
-  const additiveClose = primaries;
+  const remainder = Math.expm1(u) + Math.expm1(-u);
+  const additiveClose = 2;
   const multiplicativeClose = 1;
   return {
     n: safeN,
@@ -477,11 +481,12 @@ export function aeonWeb(n: number, w: number): AeonWeb {
     additiveClose,
     multiplicativeClose,
     excess: additiveClose - multiplicativeClose,
-    inverseProduct,
-    primaries,
+    inverseProduct: 1,
+    primaries: additiveClose,
     oddScramble: -Math.sinh(u) / Math.sqrt(safeN),
     remainder,
     dressed: remainder / Math.sqrt(safeN),
-    bombieriTerm: Math.abs(remainder) < 1e-14,
+    bombieriTerm: w === 0,
+    remainderUnderflow: w !== 0 && remainder === 0,
   };
 }

@@ -2,7 +2,7 @@
 
 Desk copies of the SIPR Volume 3 v6.00 Riemann ledger, the prime-side estimate, and the equations the Critical Bench recomputes.
 
-**Status.** Theorem 20 is Bombieri’s sentence written five ways. The five ways agree, and that agreement is the lock of ξ on ℂ. The lock does not derive the vanishing from a weaker premise. The vanishing is the second residual of the prime weight. Ramanujan’s \(P=E_2\) is the incomplete count, not that residual; the flux of the lattice sum is the correction \(3/(\pi y)\), and modularity keeps it at every finite height. The shared pattern is the booking of an even transverse remainder. It is not an identity of the two functions, and it does not force \(w=0\). The interior comparison stays open. Four restricted regimes are closed and named in the prime-side ledger. The direct check is the flux verification. This repository is not a Clay certificate.
+**Status.** Theorem 20 is Bombieri’s sentence written five ways. The five ways agree, and that agreement is the lock of ξ on ℂ. The lock does not derive the vanishing from a weaker premise. The mechanism is the same one Volume 2 uses on Fefferman’s problem (A): organized residual is confined, handed across the bond, and rebounds rather than vanishing. Here the static flux is that confinement. The faces sum as \(1+1=2\) and multiply as \(1\times 1=1\). The excess \(2-1=1\) is posted onto the neighbors as the pressure. The snap \(\kappa(n,w)\) is the residual inside the cell. The defect of the handing is zero at every latitude. That is the close. It does not force \(w=0\), and it is not the little-o of the prime sum under the atom. The note is [the Navier–Stokes mechanism](papers/SIPR_Vol3_ns_mechanism.md). This repository is not a Clay certificate.
 
 The work is for the Quadratic Relativity thesis and for the K-Dropz / REN runtime. A parallel is filed only when both sides are written as formulas. A shared shape is not an identity. No ad hoc closure.
 
@@ -12,7 +12,7 @@ The full index is [papers/README.md](papers/README.md).
 
 | Note | What it is |
 | --- | --- |
-| [v6.00 lock](papers/SIPR_Vol3_v6_lock.md) | Bombieri’s sentence in five writings, and what v6.00 withdrew |
+| [Navier–Stokes mechanism](papers/SIPR_Vol3_ns_mechanism.md) | The same close as Volume 2. The static flux confines the excess. The snap rebounds. The defect is zero. Not a derivation of \(w\equiv 0\) (26 December 2026) |
 | [Static flux](papers/SIPR_Vol3_static_flux.md) | The vanishing as the second residual. The booking survives; the vanishing is not transferred (26 December 2026) |
 | [Flux verification](papers/SIPR_Vol3_flux_verification.md) | Propositions 1–4, the \(E_2\) cocycle, and the ledger of what is not an identity |
 | [Referee spine](papers/SIPR_Vol3_referee_spine.md) | The tagged chain a referee can check, ending at the open bound |
@@ -28,7 +28,7 @@ The full index is [papers/README.md](papers/README.md).
 
 ## Equations
 
-[bench/sipr-math.ts](bench/sipr-math.ts) is the TypeScript module the bench runs. [bench/sipr-math.lock.test.ts](bench/sipr-math.lock.test.ts) checks the split of the plane, the second residual, and the excess. [bench/critical-bench.tsx](bench/critical-bench.tsx) is the lock panel. It reports the additive close \(1+1=2\), the multiplicative close \(1\times 1=1\), the excess \(2-1=1\), and the snap \(\kappa(n,w)\). The excess is constant. The snap is a property of the weight. Neither one forces \(w=0\) at a zero of \(\zeta\). The interior comparison stays open. The panel also carries Hardy’s Z on the line, the Gaussian atom, and the envelope ratio. Hardy’s Z is the restriction to the line, not the lock. Nothing in the module forces \(w=0\).
+[bench/sipr-math.ts](bench/sipr-math.ts) is the TypeScript module the bench runs. [bench/sipr-math.lock.test.ts](bench/sipr-math.lock.test.ts) checks the split of the plane, the second residual, and the excess. [bench/critical-bench.tsx](bench/critical-bench.tsx) is the lock panel. It reports the additive close \(1+1=2\), the multiplicative close \(1\times 1=1\), the excess \(2-1=1\), and the snap \(\kappa(n,w)\). The excess is the static flux, posted onto the neighbors as pressure. The snap is handed and rebounds. That is the close, the same mechanism as Volume 2. It does not force \(w=0\) at a zero of \(\zeta\). Hardy’s Z is the restriction to the line, not the lock.
 
 Run the check with `node --experimental-strip-types --test bench/sipr-math.lock.test.ts`.
 
@@ -38,7 +38,7 @@ Run the check with `node --experimental-strip-types --test bench/sipr-math.lock.
 papers/                         desk copies of the Volume 3 notes, with their own index
 bench/sipr-math.ts              equations used by the Critical Bench
 bench/sipr-math.lock.test.ts    the lock check: plane split, second residual, excess ≠ snap
-bench/critical-bench.tsx        the lock panel. It does not close the interior strip
+bench/critical-bench.tsx        the lock panel. Static flux confines; the snap rebounds
 ```
 
 Author of the volume: Marcus Scott Okutsu · Independent researcher · Fresno, California

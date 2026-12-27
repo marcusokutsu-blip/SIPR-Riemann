@@ -319,7 +319,7 @@ function LockPanel({
     <section className="mb-5 rounded-card border border-brass/50 bg-panel p-4" aria-label="Lock of xi on the complex plane">
       <h2 className="font-serif text-2xl text-bone">One Aeon: the lock of ξ on ℂ</h2>
       <p className="mt-2 text-sm leading-relaxed text-bone">
-        One SIPR web at this trial. The glue is the sum of the faces: 1 + 1 = 2. The product of the two unit faces is 1 × 1 = 1. The excess, the missing 1, does not sit inside either bond. It is posted onto the neighbors as the gravity. The snap past the two primaries is κ. It is zero on the line and positive off it. Bombieri’s sentence is the vanishing of that snap. The excess is not the snap, and the posting does not set the snap to zero.
+        One SIPR web at this trial, closed the way the Navier–Stokes ledger closes. The faces sum as 1 + 1 = 2 and multiply as 1 × 1 = 1. The excess, the missing 1, is the static flux: pressure posted onto the neighbors. The snap κ is the residual inside the cell. It is handed to its partner and rebounds. The defect of that handing is zero at every latitude. The mechanism does not set the snap to zero.
       </p>
       <dl className="mt-3 grid gap-2 sm:grid-cols-2">
         <Readout

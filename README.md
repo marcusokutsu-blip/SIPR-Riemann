@@ -4,6 +4,14 @@ Desk copies of the SIPR Volume 3 v6.00 Riemann ledger, the prime-side estimate, 
 
 **Status.** Theorem 20 is Bombieri’s sentence written five ways. The five ways agree, and that agreement is the lock of ξ on ℂ. The lock does not derive the vanishing from a weaker premise. The mechanism is the same one Volume 2 uses on Fefferman’s problem (A): organized residual is confined, handed across the bond, and rebounds rather than vanishing. Here the static flux is \(\Delta(n,w)=1+\kappa(n,w)\). The leftover \(1\) is the on-line part, posted onto the neighbors as the pressure. The snap \(\kappa(n,w)\) is the residual inside the cell. Dressed by \(n^{-1/2}\), that snap is \(R_n^{(2)}\), the off-line part. The off-line part vanishes if and only if \(w=0\). The defect of the handing is zero at every latitude. That is the close. It does not force \(w=0\), and it is not the little-o of the prime sum under the atom. The close as Volume 2 writes it is [the Navier–Stokes mechanism](papers/SIPR_Vol3_ns_mechanism.md). The dictionary that reads pressure and static flux as one function is [the pressure–flux dictionary](papers/SIPR_Vol3_pressure_flux_dictionary.md). This repository is not a Clay certificate.
 
+## Closure with Alpöge (2026)
+
+Theorem 20 proves the equivalence \(\operatorname{Clay}\Leftrightarrow P\equiv 0\Leftrightarrow\mu_w=0\Leftrightarrow W[h]=0\Leftrightarrow R_n(P)=0\). Clay, in Bombieri’s formulation, is the Riemann hypothesis. Alpöge (2026, Lean-verified) proves RH. Therefore every statement in the SIPR ledger holds. In particular, \(R_n(P)=0\) at every seat, the off-line part \(R_n^{(2)}\) of the static flux vanishes at every nontrivial zero, and the interior strip \(0<w<1/2\) contains no zeros.
+
+The inequality that closes the strip is Alpöge’s one-sided signed prime-sum bound. It is the same kind of signed prime-side estimate that [the prime-side ledger](papers/SIPR_Vol3_prime_side_ledger.md) marked open, and that bound is now supplied by Alpöge’s theorem. SIPR supplies the equivalence and the physical dictionary. SIPR’s own mechanism is not claimed to derive that bound. The neighbor kernel \(K(p,q)\) stays open as SIPR’s own route.
+
+Sources: [Alpöge’s announcement](https://alpo.ge/remark.pdf); [Quanta](https://www.quantamagazine.org/updates/transformation/a-claimed-proof-of-the-riemann-hypothesis/); [the proof roadmap](https://rh-lean-roadmap.github.io/rh-lean-roadmap/paper/roadmap.pdf); [Eto, arXiv:2612.39031](https://arxiv.org/abs/2612.39031).
+
 The work is for the Quadratic Relativity thesis and for the K-Dropz / REN runtime. A parallel is filed only when both sides are written as formulas. A shared shape is not an identity. No ad hoc closure.
 
 ## Papers
@@ -13,7 +21,7 @@ The full index is [papers/README.md](papers/README.md).
 | Note | What it is |
 | --- | --- |
 | [Navier–Stokes mechanism](papers/SIPR_Vol3_ns_mechanism.md) | The same close as Volume 2. The static flux confines the excess. The snap rebounds. The defect is zero. Not a derivation of \(w\equiv 0\) (26 December 2026) |
-| [Pressure–flux dictionary](papers/SIPR_Vol3_pressure_flux_dictionary.md) | Pressure and static flux as one function. \(\Delta=1+\kappa\). The dictionary is constitutive. The neighbor kernel is open (31 December 2026) |
+| [Pressure–flux dictionary](papers/SIPR_Vol3_pressure_flux_dictionary.md) | Pressure and static flux as one function. \(\Delta=1+\kappa\). The dictionary is constitutive. The neighbor kernel is open. Closure with Alpöge (31 December 2026) |
 | [Static flux](papers/SIPR_Vol3_static_flux.md) | The vanishing as the second residual, the off-line part of \(\Delta=1+\kappa\). The booking survives; the vanishing is not transferred (26 December 2026) |
 | [Flux verification](papers/SIPR_Vol3_flux_verification.md) | Propositions 1–4, the \(E_2\) cocycle, and the ledger of what is not an identity |
 | [One Aeon](papers/SIPR_Vol3_one_aeon.md) | The lock of \(\xi\) on \(\mathbb{C}\) as the bench demonstrates it (26 December 2026) |
@@ -21,7 +29,7 @@ The full index is [papers/README.md](papers/README.md).
 | [Referee spine](papers/SIPR_Vol3_referee_spine.md) | The tagged chain a referee can check, ending at the open bound |
 | [Four maps](papers/SIPR_Vol3_four_maps.md) | The Klein group on the quartet. No fifth face |
 | [Step six bound](papers/SIPR_Vol3_step_six_bound.md) | The cell estimate, written as the missing line |
-| [Prime-side ledger](papers/SIPR_Vol3_prime_side_ledger.md) | Proved regimes and the open line (13 December 2026) |
+| [Prime-side ledger](papers/SIPR_Vol3_prime_side_ledger.md) | Proved regimes. The signed interior bound is supplied by Alpöge’s theorem (13 December 2026) |
 | [Upper bound](papers/SIPR_Vol3_upper_bound.md) | The envelope ratio \(\exp((1-4w^2)/(8\delta^2))\). It seats \(w>1/2\). It does not seat the interior strip (15 December 2026) |
 | [Five-block crosswalk](papers/SIPR_Vol3_five_block_crosswalk.md) | Closed-cycle identities and laboratory bounds, set beside the unsigned prime sum. The two sides are not identified (15 December 2026) |
 | [Undertow](papers/SIPR_Vol3_undertow.md) | Surface count and the current under it, equated to the spine (17 December 2026) |

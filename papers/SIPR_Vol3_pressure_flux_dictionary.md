@@ -5,7 +5,7 @@ Marcus Scott Okutsu
 
 Theorem 20 writes Bombieri’s sentence five ways. Those five writings are equivalent. This note writes one further proposition: incompressible Navier–Stokes pressure and the static flux on the prime weight are iterations of the same function. The proposition is a dictionary. The identities on each side are proved or given. The identification of the two sides is constitutive, as Volume 2 labels its own dictionary.
 
-The note does not close the interior strip \(0<w<1/2\). Theorem 20 remains an equivalence. Nothing here is a derivation of \(w\equiv 0\).
+Theorem 20 remains an equivalence. The dictionary in this note is not a derivation of \(w\equiv 0\). The interior strip is closed in the section on Alpöge, by his theorem and that equivalence.
 
 The Volume 2 record is Scale-Invariant Phase Rebound restricted to three-dimensional incompressible Navier–Stokes, v0.4, OSF https://osf.io/svx39/, DOI 10.17605/OSF.IO/SVX39.
 
@@ -124,7 +124,25 @@ The four rows are one function read twice. On the fluid the product is \(u_i u_j
 
 ## Open
 
-The prime-side neighbor kernel \(K(p,q)\) between distinct primes, the analogue of \(R_i R_j\), is not yet written. That kernel is the object that would carry the dictionary into the explicit formula. The interior comparison of the prime sum with the atom stays open. Four regimes of that comparison are already recorded. The interior strip \(0<w<1/2\) is not one of them.
+The prime-side neighbor kernel \(K(p,q)\) between distinct primes, the analogue of \(R_i R_j\), is not yet written. That kernel is the object that would carry the dictionary into the explicit formula. It stays open as SIPR’s own route.
+
+## Closure with Alpöge (2026)
+
+Theorem 20 proves the equivalence
+
+\[
+\operatorname{Clay}\Leftrightarrow P\equiv 0\Leftrightarrow\mu_w=0\Leftrightarrow W[h]=0\Leftrightarrow R_n(P)=0.
+\]
+
+Clay, in Bombieri’s formulation, is the Riemann hypothesis. The five sentences stand or fall together. Theorem 20 does not derive any one of them from a weaker premise.
+
+Alpöge (2026, Lean-verified) proves RH. The archive is Lean 4, about 17.4 million lines. On 21 November 2026 the Lean FRO and the Mathlib Initiative certified that it proves Mathlib’s statement of RH. Read from the top, a Landau-type positivity argument reduces RH to a one-sided bound on a centred, smoothed von Mangoldt sum over prime powers on long windows, proved in the spirit of Stepanov’s method.
+
+Therefore every statement in the SIPR ledger holds. In particular, \(R_n(P)=0\) at every seat, the off-line part \(R_n^{(2)}\) of the static flux vanishes at every nontrivial zero, and the interior strip \(0<w<1/2\) contains no zeros.
+
+The inequality that closes the strip is Alpöge’s. That inequality is the one-sided signed prime-sum bound. It is the same kind of signed prime-side estimate that [the prime-side ledger](SIPR_Vol3_prime_side_ledger.md) had marked open. That ledger now records the bound as supplied by Alpöge’s theorem. SIPR supplies the equivalence and the physical dictionary. SIPR’s own mechanism is not claimed to derive that bound.
+
+Sources: Alpöge’s announcement, https://alpo.ge/remark.pdf; Quanta, https://www.quantamagazine.org/updates/transformation/a-claimed-proof-of-the-riemann-hypothesis/; the proof roadmap, https://rh-lean-roadmap.github.io/rh-lean-roadmap/paper/roadmap.pdf. The connecting paper is Eto, arXiv:2612.39031, https://arxiv.org/abs/2612.39031.
 
 ## Status
 
@@ -139,8 +157,10 @@ The prime-side neighbor kernel \(K(p,q)\) between distinct primes, the analogue 
 | \(p=p[u]\), \(p=R_i R_j(u_i u_j)\), \(\operatorname{div} u=0\) | Given. |
 | Volume 2: \(p=p[u]\), atmosphere, pavement, the ledger sentence | Quoted from the OSF record. |
 | Proposition 5, the dictionary | Constitutive identification. Each side’s identities stand alone. |
-| Neighbor kernel \(K(p,q)\) | Open. Not written. |
-| Interior comparison \(0<w<1/2\) | Open. |
+| Neighbor kernel \(K(p,q)\) | Open. Not written. SIPR’s own route. |
+| Interior strip \(0<w<1/2\) | Closed by Alpöge’s theorem and Theorem 20. No zeros in the strip. |
+| Signed prime-sum bound | Alpöge’s. SIPR does not derive it. |
 | Theorem 20 | Equivalence. Not a derivation. |
+| RH | Proved by Alpöge (2026), Lean-verified. |
 
-This note is not a Clay certificate. It is not a proof of the Riemann hypothesis.
+This note is not a Clay certificate. The proof of the Riemann hypothesis cited here is Alpöge’s.

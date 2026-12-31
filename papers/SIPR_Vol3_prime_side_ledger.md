@@ -47,7 +47,7 @@ Because \(E(x)\) is itself an explicit sum over non-trivial zeros (including any
 
 ## Status
 
-The smooth piece is proved and smaller than the atom. The absolute majorant is proved and larger than the atom inside the strip. The signed error integral is open, and circular with the claim if the zeros inside \(E(x)\) are used to cancel it. Theorem 20 of v6.00 remains an equivalence. This ledger does not close it.
+The smooth piece is proved and smaller than the atom. The absolute majorant is proved and larger than the atom inside the strip. The signed error integral is the same kind of signed prime-side estimate that Alpöge’s theorem now supplies. This ledger’s own estimates do not derive that bound. Theorem 20 of v6.00 remains an equivalence.
 
 ## Mean-square average over \(\gamma\) (added 13 December 2026)
 
@@ -151,7 +151,7 @@ In each case the cycle count across the envelope stays large, so the smooth phas
 
 ## Status after the two checks
 
-The cell identity is an equality with every piece named. The four regime closures stand. The interior strip \(0<w<1/2\) at every \(\gamma\), on the discrete error, while \(w>0\) is allowed, remains open. Closing it requires a positivity structure on this kernel, or a zero-density/real-part bound near \(\gamma\), or an explicit cancellation among nearby zeros. None of these follows from regrouping the prime side, the smooth term, or the mean square. Theorem 20 of v6.00 remains an equivalence.
+The cell identity is an equality with every piece named. The four regime closures stand. The interior strip \(0<w<1/2\) at every \(\gamma\), on the discrete error, while \(w>0\) is allowed, is the signed estimate this ledger left open. That bound is now supplied by Alpöge’s theorem. Closing it inside this ledger would still require a positivity structure on this kernel, or a zero-density/real-part bound near \(\gamma\), or an explicit cancellation among nearby zeros. None of these follows from regrouping the prime side, the smooth term, or the mean square. Theorem 20 of v6.00 remains an equivalence.
 
 ## Pinned cell pieces (15 December 2026)
 
@@ -252,4 +252,4 @@ What would have to supply it is oscillatory cancellation inside \(F_{\mathrm{nea
 
 What does not supply it. The closed five-cycle \(\sum D\equiv 0\), the duplex cancellation \(\lVert W_{--}\rVert_F=0\), the continuous face sum \(H_{\mathrm{left}}(T)+H_{\mathrm{right}}(T)=0\), the weight \(w_\varphi\approx 0.618\), the WEP laboratory envelope, the NTK floor on held tokens, and a coupling \(\delta=\delta(\gamma)\). The 21 November first-moment evaluation used a compact seat. v6.00 marked that seat inadmissible. It is not restored here.
 
-The four regime closures stand. Theorem 20 of v6.00 remains an equivalence. This entry names the gap. It does not close it.
+The four regime closures stand. Theorem 20 of v6.00 remains an equivalence. This entry names the gap. The signed bound that closes it is now supplied by Alpöge’s theorem. This ledger does not derive that bound.

@@ -1,6 +1,15 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { aeonWeb, lockOnC, signChanges, staticFlux, SCHEMA_VERSION } from "./sipr-math.ts";
+import {
+  aeonWeb,
+  lockOnC,
+  signChanges,
+  snapFactor,
+  staticFlux,
+  staticFluxDelta,
+  staticFluxSplit,
+  SCHEMA_VERSION,
+} from "./sipr-math.ts";
 
 function phi(n: number, w: number): number {
   return n ** -0.5 * Math.exp(-w * Math.log(n));
@@ -64,4 +73,31 @@ test("one Aeon: the excess is the missing 1, and the snap is not that excess", (
   assert.ok(Math.abs(off.excess - off.remainder) > 0.5);
   assert.equal(off.bombieriTerm, false);
   assert.ok(Math.abs(off.dressed - off.remainder / Math.sqrt(2)) < 1e-12);
+});
+
+test("static flux Δ is 1 + κ, even in w, and splits as on-line plus off-line", () => {
+  const ns = [2, 3, 5, 7, 10, 97, 1000, 1e4, 1e5, 1e6];
+  const ws = [0, 0.01, 0.05, 0.1, 0.2, 0.35, 0.5];
+
+  for (const n of ns) {
+    assert.equal(staticFluxDelta(n, 0), 1);
+    for (const w of ws) {
+      const delta = staticFluxDelta(n, w);
+      assert.ok(delta >= 1);
+      assert.ok(Math.abs(delta - staticFluxDelta(n, -w)) < 1e-12);
+      assert.ok(Math.abs(delta - 1 - aeonWeb(n, w).remainder) < 1e-12);
+      if (w !== 0) {
+        assert.ok(Math.abs(delta - 1 - (snapFactor(n, w) - 2)) < 1e-10);
+      } else {
+        assert.equal(delta - 1, snapFactor(n, w) - 2);
+      }
+
+      const split = staticFluxSplit(n, w);
+      const sum = split.onLine + split.offLine;
+      const scale = Math.max(Math.abs(split.total), 1e-300);
+      assert.ok(Math.abs(split.total - sum) / scale <= 1e-12);
+      assert.ok(Math.abs(split.onLine - n ** -0.5) < 1e-15);
+      assert.ok(Math.abs(split.offLine - staticFlux(n, w)) < 1e-15);
+    }
+  }
 });

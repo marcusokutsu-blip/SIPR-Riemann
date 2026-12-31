@@ -64,3 +64,5 @@ The lock panel reports, at the current trial:
 - the sound on the circle and the static-flux sum.
 
 The excess stays \(1\) when \(\sigma\) moves. The snap is zero on the line and positive off it. Zero snap is the line. The posting does not set the snap to zero. A sign change of Hardy’s \(Z\) samples the circle. It does not see the normal remainder.
+
+The static flux is \(\Delta(n,w)=1+\kappa(n,w)\). The leftover \(1\) is the on-line part. The dressed snap \(n^{-1/2}\kappa\) is the off-line part. The static-flux sum on the bench is the Gaussian-weighted sum of that off-line part.

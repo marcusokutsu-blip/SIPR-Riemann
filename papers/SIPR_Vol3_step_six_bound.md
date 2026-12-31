@@ -1,6 +1,6 @@
 # Step six, written out
 
-This is the estimate the cell argument needs and does not have. It is recorded so the bench and the spine name the same object.
+This is the estimate the cell argument needs. It is recorded so the bench and the spine name the same object. The signed bound is now supplied by Alpöge’s theorem. This note does not derive that bound.
 
 ## Setup
 
@@ -66,4 +66,6 @@ The absolute envelope is no longer an unnamed gap. [The upper bound](SIPR_Vol3_u
 
 It sits under the atom for every \(\delta>0\) precisely when \(w>1/2\). That seats the outer strip. It refuses \(0\le w<1/2\).
 
-The signed certificate \(|S_{\le X}|+T_{>X}\), with the saddle inside \(X\) and with no zero used in the tail, is still the missing line for the interior. A prefix quieter than the atom is not that line. Theorem 20 would transport a proved interior bound to \(P\equiv 0\). That bound is not proved.
+The signed certificate \(|S_{\le X}|+T_{>X}\), with the saddle inside \(X\) and with no zero used in the tail, is the signed estimate this note left as the missing line for the interior. A prefix quieter than the atom is not that line. Theorem 20 would transport a proved interior bound to \(P\equiv 0\). That bound is now supplied by Alpöge’s theorem. This note does not derive that bound. The interior strip \(0<w<1/2\) contains no zeros.
+
+The closure with Alpöge (2026) is written in [the pressure–flux dictionary](SIPR_Vol3_pressure_flux_dictionary.md).

@@ -3,7 +3,7 @@
 Marcus Scott Okutsu
 15 December 2026
 
-The line missing from [step six](SIPR_Vol3_step_six_bound.md) is an upper bound on the prime side that can be compared with the atom. This note writes that bound. It does not close the interior strip, and it does not close Theorem 20.
+The line missing from [step six](SIPR_Vol3_step_six_bound.md) is an upper bound on the prime side that can be compared with the atom. This note writes that bound. This envelope does not close the interior strip, and it does not close Theorem 20. The interior strip is closed by Alpöge’s theorem and that equivalence.
 
 The same comparison is what `regime::majorant` and `regime::atom` evaluate. The Smith chart in `regime::inverse_ledger` names the point. It does not change the ratio.
 
@@ -151,4 +151,6 @@ Found: the zero-free upper envelope \(M(\delta)\), and the identity that says wh
 
 Not found: a tail \(T_{>X}\), saddle included, with \(U<A(w)\) for a sequence \(\delta\to 0^+\) at a fixed \(w\in(0,1/2)\), at every height, without using the zeros inside \(E(x)\). The prime-side ledger already says that step is circular with the zero-location claim if those zeros are used to cancel the error. This note does not supply a different cancellation.
 
-Theorem 20 of v6.00 remains an equivalence. The interior strip stays booked.
+Theorem 20 of v6.00 remains an equivalence. The interior strip \(0<w<1/2\) contains no zeros. The signed bound is supplied by Alpöge’s theorem. This note does not derive that bound.
+
+The closure with Alpöge (2026) is written in [the pressure–flux dictionary](SIPR_Vol3_pressure_flux_dictionary.md).

@@ -1,0 +1,8 @@
+{
+  "name": "sipr-riemann",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --experimental-strip-types --test bench/sipr-math.lock.test.ts"
+  }
+}

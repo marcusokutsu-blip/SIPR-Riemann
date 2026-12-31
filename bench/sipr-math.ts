@@ -1,9 +1,10 @@
 /** Live objects from SIPR Volume 3 v6.00.
  * The lock is ξ as a function on ℂ: Γ = 2ρ − 1, the tangential prime sum,
  * and the normal factor n^{−w} kept apart from that sum.
- * The vanishing is the second residual, the static flux.
+ * The static flux is Δ(n,w) = 1 + κ(n,w). The leftover 1 is the on-line part.
+ * The second residual R^{(2)} is the off-line part. That part vanishes iff w = 0.
  * Theorem 20 equates that vanishing with Bombieri. The equivalence is the
- * confirmation. Nothing here forces the flux to zero.
+ * confirmation. Nothing here forces the off-line part to zero.
  * The elliptic probe is a local a_p. It is not BSD. */
 
 export const SCHEMA_VERSION = "sipr-v3-v6.00-ledger-1";
@@ -344,7 +345,8 @@ export function bsdLocalProbe(
  * The first residual is the lift off the line, φ(w) − φ(0).
  * The two faces add to the second residual, which is even and carries no phase:
  * R^{(2)}(n,w) = φ(w) + φ(−w) − 2φ(0) = n^{−1/2} · 2 (cosh(w log n) − 1).
- * This is the static flux of that prime. It is zero for every n precisely when w = 0.
+ * This is the off-line part of the static flux of that prime.
+ * It is zero for every n precisely when w = 0.
  */
 export function staticFlux(n: number, w: number): number {
   if (!(n > 1) || !Number.isFinite(w)) return 0;
@@ -353,7 +355,39 @@ export function staticFlux(n: number, w: number): number {
   return 2 * (Math.cosh(y) - 1) / Math.sqrt(n);
 }
 
-/** Gaussian-weighted sum of the static flux. The phase is not in this sum.
+/**
+ * Static flux Δ(n,w) = 1 + κ(n,w), with κ = n^w + n^{−w} − 2.
+ * The leftover 1 is the on-line part. κ is the snap.
+ * expm1 keeps a tiny latitude from collapsing to the line.
+ */
+export function staticFluxDelta(n: number, w: number): number {
+  if (!(n > 1) || !Number.isFinite(w)) return 1;
+  if (w === 0) return 1;
+  const u = w * Math.log(n);
+  return 1 + Math.expm1(u) + Math.expm1(-u);
+}
+
+export type StaticFluxSplit = {
+  onLine: number;
+  offLine: number;
+  total: number;
+};
+
+/**
+ * Split of n^{−1/2} Δ(n,w) = n^{−1/2} + R_n^{(2)}(w).
+ * onLine is the leftover dressed by the on-line weight.
+ * offLine is the second residual. total is their sum.
+ */
+export function staticFluxSplit(n: number, w: number): StaticFluxSplit {
+  const safeN = n > 1 ? n : 2;
+  const onLine = 1 / Math.sqrt(safeN);
+  const kappaSnap = w === 0 || !Number.isFinite(w) ? 0 : Math.expm1(w * Math.log(safeN)) + Math.expm1(-w * Math.log(safeN));
+  const offLine = onLine * kappaSnap;
+  const total = onLine * staticFluxDelta(safeN, w);
+  return { onLine, offLine, total };
+}
+
+/** Gaussian-weighted sum of the off-line part of the static flux. The phase is not in this sum.
  * The factor log p is Λ(p^k). Von Mangoldt at a prime power is log p, not k log p. */
 export function fluxSum(w: number, T: number, limit = 4000): number {
   const height = Math.max(Math.abs(T), 2 * Math.PI + 1);
@@ -449,7 +483,8 @@ export function lockOnC(sigma: number, gamma: number, limit = 4000): LockOnC {
  * One SIPR Aeon. The sum of the faces is 1 + 1 = 2. That sum is the glue.
  * The two unit faces multiply as 1 × 1 = 1. The product is identically 1.
  * The excess 2 − 1 = 1 is constant and is the gravity on the neighbors.
- * The snap is the remainder. bombieriTerm is the equivalence at w = 0.
+ * The snap is the remainder. The static flux is Δ = 1 + κ.
+ * bombieriTerm is the equivalence at w = 0.
  * It is the confirmation, not a float test, and it does not force the latitude.
  */
 export type AeonWeb = {

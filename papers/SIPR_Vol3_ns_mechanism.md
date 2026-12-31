@@ -42,3 +42,5 @@ The equivalence at \(w=0\) is the confirmation that the snap and the line are th
 ## What this close is not
 
 It is not a derivation of Bombieri’s sentence. Theorem 20 remains an equivalence: the vanishing of the snap is the same sentence as \(w\equiv 0\), and the mechanism does not force that vanishing. It is not the little-o comparison of the prime sum with the atom. That comparison is a different sentence. Four regimes of it are closed, and the interior pointwise estimate through the saddle is not one of them. Volume 2 did not close by that estimate either. The prize statements, Fefferman’s and Bombieri’s, stay with the referee.
+
+See also: [SIPR_Vol3_pressure_flux_dictionary.md](SIPR_Vol3_pressure_flux_dictionary.md).

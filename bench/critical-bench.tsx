@@ -17,6 +17,7 @@ import {
   hardyZ,
   kappa,
   aeonWeb,
+  staticFluxDelta,
   lockOnC,
   quartet,
   signChanges,
@@ -120,8 +121,9 @@ export function CriticalBench() {
         <p className="mt-3 max-w-xl text-base leading-relaxed text-pretty text-bone">
           One SIPR Aeon. The faces sum as 1 + 1 = 2. They multiply as 1 × 1 = 1.
           The excess, the missing 1, is the gravity posted onto the neighbors. The snap
-          inside the cell is κ, and it is zero only on the line. Γ = 2ρ − 1 splits the
-          plane. A sign change of Hardy’s Z only samples the circle.
+          inside the cell is κ, and it is zero only on the line. The static flux is
+          Δ = 1 + κ. The leftover 1 is the on-line part. R^(2) is the off-line part.
+          Γ = 2ρ − 1 splits the plane. A sign change of Hardy’s Z only samples the circle.
         </p>
       </header>
 
@@ -320,7 +322,7 @@ function LockPanel({
     <section className="mb-5 rounded-card border border-brass/50 bg-panel p-4" aria-label="Lock of xi on the complex plane">
       <h2 className="font-serif text-2xl text-bone">One Aeon: the lock of ξ on ℂ</h2>
       <p className="mt-2 text-sm leading-relaxed text-bone">
-        One SIPR web at this trial. The sum of the faces is the glue: 1 + 1 = 2. The product of the unit faces is 1 × 1 = 1, and that product is identically 1. The excess, the missing 1, is the static flux posted onto the neighbors. The snap is the remainder inside the cell. The equivalence at w = 0 confirms the term. It does not propel the latitude, and it does not have to. The masses and the energies of the cell are already on the ledger. Lock and flux below stay on this seat’s ordinate. The atom and the bound follow the height preset, which can jump far above the seat.
+        One SIPR web at this trial. The sum of the faces is the glue: 1 + 1 = 2. The product of the unit faces is 1 × 1 = 1, and that product is identically 1. The excess, the missing 1, is the on-line part of the static flux, posted onto the neighbors. The snap is the remainder inside the cell. The static flux is Δ = 1 + κ. The leftover 1 is factored by the other Klein pair through R^(2), the off-line part. The equivalence at w = 0 confirms the term. It does not propel the latitude, and it does not have to. The masses and the energies of the cell are already on the ledger. Lock and flux below stay on this seat’s ordinate. The atom and the bound follow the height preset, which can jump far above the seat.
       </p>
       <dl className="mt-3 grid gap-2 sm:grid-cols-2">
         <Readout
@@ -336,7 +338,7 @@ function LockPanel({
         <Readout
           label="Excess, gravity on neighbors"
           value={formatNum(web.excess, 0)}
-          hint="2 − 1. Constant. Posted outward. Not the snap."
+          hint="2 − 1. Constant. Posted outward. The on-line part of Δ. Not the snap."
         />
         <Readout
           label="Inverse product"
@@ -354,9 +356,14 @@ function LockPanel({
           hint={web.bombieriTerm ? "Zero. The snap sits on the line. The excess is still 1." : "Positive. The snap is open. The excess on the neighbors is still 1."}
         />
         <Readout
-          label="Dressed flux"
+          label="Static flux Δ"
+          value={formatNum(staticFluxDelta(web.n, web.w), 4)}
+          hint="1 + κ. Leftover 1 plus the snap. Equals 1 on the line."
+        />
+        <Readout
+          label="Dressed off-line part"
           value={formatNum(web.dressed, 4)}
-          hint="n^{−1/2} · κ. The on-line weight is known and factors out."
+          hint="n^{−1/2} · κ = R^(2). Vanishes only on the line. The on-line weight is known and factors out."
         />
         <Readout
           label="Normal, Re Γ"
@@ -378,12 +385,12 @@ function LockPanel({
           }
         />
         <Readout
-          label="Static flux, the tail"
+          label="Off-line part, the tail"
           value={formatNum(flux, 4)}
           hint={
             lock.onCircle
-              ? "w = 0, so the second residual of every prime is zero. The tail surplus is zero."
-              : `Sum of R^(2) against the Gaussian. The atom Δ is ${formatNum(atom, 4)}. The flux is not claimed smaller.`
+              ? "w = 0, so the second residual of every prime is zero. The tail surplus is zero. Δ itself is 1."
+              : `Sum of R^(2) against the Gaussian. The atom Δ(w) is ${formatNum(atom, 4)}. The off-line part is not claimed smaller.`
           }
         />
       </dl>

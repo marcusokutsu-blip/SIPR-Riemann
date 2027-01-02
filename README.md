@@ -6,9 +6,11 @@ Desk copies of the SIPR Volume 3 v6.00 Riemann ledger, the prime-side estimate, 
 
 ## Closure with Alpöge (2026)
 
-Theorem 20 proves the equivalence \(\operatorname{Clay}\Leftrightarrow P\equiv 0\Leftrightarrow\mu_w=0\Leftrightarrow W[h]=0\Leftrightarrow R_n(P)=0\). Clay, in Bombieri’s formulation, is the Riemann hypothesis. Alpöge (2026, Lean-verified) proves RH. Therefore every statement in the SIPR ledger holds. In particular, \(R_n(P)=0\) at every seat, the off-line part \(R_n^{(2)}\) of the static flux vanishes at every nontrivial zero, and the interior strip \(0<w<1/2\) contains no zeros.
+Theorem 20 is the equivalence \(\operatorname{Clay}\Leftrightarrow P\equiv 0\Leftrightarrow\mu_w=0\Leftrightarrow W[h]=0\Leftrightarrow R_n(P)=0\). Clay, in Bombieri’s formulation, is the Riemann hypothesis. Alpöge (2026, Lean-verified) claims RH. This desk has not replayed the library. If that certificate stands, the five sentences transport forward, because each of them is the sentence \(w\equiv 0\). In particular the off-line part \(R_n^{(2)}\) vanishes at every nontrivial zero, and the strip \(0<w<1/2\) contains no zeros.
 
-The inequality that closes the strip is Alpöge’s one-sided signed prime-sum bound. It is the same kind of signed prime-side estimate that [the prime-side ledger](papers/SIPR_Vol3_prime_side_ledger.md) marked open, and that bound is now supplied by Alpöge’s theorem. SIPR supplies the equivalence and the physical dictionary. SIPR’s own mechanism is not claimed to derive that bound. The neighbor kernel \(K(p,q)\) stays open as SIPR’s own route.
+The transport is one direction. It does not derive Clay from the Gaussian atom. Alpöge’s remainder bound is not that atom. The two separation arrows v6.00 left as prose stay prose. The neighbor kernel \(K(p,q)\) stays open. The reverse reading, P=NP as the inverse of the lock, is a shape and not a corollary. The half-step in hand is the partner reflection \(s\mapsto 1-s\). Alpöge’s half is the square-root split \(m\gtrsim\sqrt{x}\). They are not the same operation. The note is [the inverse half-step](papers/SIPR_Vol3_inverse_half.md).
+
+The inequality Alpöge proves is a square-root bound on a prime remainder. It is the same kind of signed prime-side estimate that [the prime-side ledger](papers/SIPR_Vol3_prime_side_ledger.md) marked open. It is not the Gaussian atom written in that ledger, and this desk does not treat the two displays as one formula. SIPR supplies the equivalence and the physical dictionary. SIPR’s own mechanism is not claimed to derive that bound. The neighbor kernel \(K(p,q)\) stays open as SIPR’s own route.
 
 Sources: [Alpöge’s announcement](https://alpo.ge/remark.pdf); [Quanta](https://www.quantamagazine.org/updates/transformation/a-claimed-proof-of-the-riemann-hypothesis/); [the proof roadmap](https://rh-lean-roadmap.github.io/rh-lean-roadmap/paper/roadmap.pdf); [Eto, arXiv:2612.39031](https://arxiv.org/abs/2612.39031).
 
@@ -20,6 +22,7 @@ The full index is [papers/README.md](papers/README.md).
 
 | Note | What it is |
 | --- | --- |
+| [Inverse half-step](papers/SIPR_Vol3_inverse_half.md) | P=NP is the reverse shape of the lock. The half-step in hand is the partner reflection, not Alpöge’s square-root budget. The reverse is not a SAT solver (1 January 2027) |
 | [Navier–Stokes mechanism](papers/SIPR_Vol3_ns_mechanism.md) | The same close as Volume 2. The static flux confines the excess. The snap rebounds. The defect is zero. Not a derivation of \(w\equiv 0\) (26 December 2026) |
 | [Pressure–flux dictionary](papers/SIPR_Vol3_pressure_flux_dictionary.md) | Pressure and static flux as one function. \(\Delta=1+\kappa\). The dictionary is constitutive. The neighbor kernel is open. Closure with Alpöge (31 December 2026) |
 | [Static flux](papers/SIPR_Vol3_static_flux.md) | The vanishing as the second residual, the off-line part of \(\Delta=1+\kappa\). The booking survives; the vanishing is not transferred (26 December 2026) |

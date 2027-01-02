@@ -8,13 +8,13 @@ The static flux on the prime weight is \(\Delta(n,w)=1+\kappa(n,w)\). The leftov
 
 ## Closure with Alpöge (2026)
 
-Theorem 20 is the equivalence \(\operatorname{Clay}\Leftrightarrow P\equiv 0\Leftrightarrow\mu_w=0\Leftrightarrow W[h]=0\Leftrightarrow R_n(P)=0\). Clay, in Bombieri’s formulation, is the Riemann hypothesis. Alpöge (2026, Lean-verified) claims RH. This desk has not replayed the library. If that certificate stands, the five sentences transport forward, because each of them is the sentence \(w\equiv 0\). The transport does not derive Clay from the Gaussian atom, and it does not reverse into a solver for NP. The half-step in hand is the partner reflection. Alpöge’s half is the square-root split. The note is [the inverse half-step](SIPR_Vol3_inverse_half.md).
+Theorem 20 is the equivalence \(\operatorname{Clay}\Leftrightarrow P\equiv 0\Leftrightarrow\mu_w=0\Leftrightarrow W[h]=0\Leftrightarrow R_n(P)=0\). Clay, in Bombieri’s formulation, is the Riemann hypothesis. Alpöge (2026, Lean-verified) claims RH. This desk has not replayed the library. If that certificate stands, the five sentences transport forward, because each of them is the sentence \(w\equiv 0\). The transport does not derive Clay from the Gaussian atom, and the reverse of the lock does not become a solver for an arbitrary formula. The reverse is the partner reflection read backwards, because \(\tau^2=\mathrm{id}\). Alpöge’s half is the square-root split. The note is [the inverse half-step](SIPR_Vol3_inverse_half.md).
 
 The inequality that closes the strip is Alpöge’s one-sided signed prime-sum bound. SIPR supplies the equivalence and the physical dictionary. SIPR’s own mechanism is not claimed to derive that bound. The neighbor kernel \(K(p,q)\) stays open as SIPR’s own route. The longer writing is in [the pressure–flux dictionary](SIPR_Vol3_pressure_flux_dictionary.md).
 
 | file | what it is |
 | --- | --- |
-| [SIPR_Vol3_inverse_half.md](SIPR_Vol3_inverse_half.md) | The reverse shape. Square-root budget versus the partner reflection. Not a SAT solver. 1 January 2027 |
+| [SIPR_Vol3_inverse_half.md](SIPR_Vol3_inverse_half.md) | The reverse of the lock is the same reflection. Not a SAT solver. 2 January 2027 |
 | [SIPR_Vol3_ns_mechanism.md](SIPR_Vol3_ns_mechanism.md) | Same close as Volume 2. Static flux confines the excess. The snap rebounds. Not a derivation of \(w\equiv 0\). 26 December 2026 |
 | [SIPR_Vol3_pressure_flux_dictionary.md](SIPR_Vol3_pressure_flux_dictionary.md) | Pressure and static flux as one function. Dictionary of product, kernel, confinement, and rebound. Constitutive identification. Neighbor kernel open. Closure with Alpöge. 31 December 2026 |
 | [SIPR_Vol3_static_flux.md](SIPR_Vol3_static_flux.md) | The vanishing as the second residual, the off-line part of \(\Delta=1+\kappa\). The booking survives. The vanishing is not transferred. 26 December 2026 |

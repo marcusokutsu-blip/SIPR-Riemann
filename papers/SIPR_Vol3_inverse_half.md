@@ -75,6 +75,16 @@ The transport is not a derivation of Clay from the Gaussian atom. Alpöge’s re
 
 The reverse is not carried by the transport. A bound on a prime remainder does not diagonalize a Boolean formula, and it does not refute SETH. The machine still does not call Theorem 20. The neighbor kernel stays open.
 
+## The reverse function
+
+The lock is the partner reflection \(\tau\), \(s\mapsto 1-s\). It sends a seat to its witness. The odd scramble changes sign under \(w\to -w\). The even flux \(n^{-1/2}\cdot 2(\cosh(w\log n)-1)\) does not, and that even term is the booked remainder.
+
+Every element of the Klein four is an involution, so \(\tau^2=\mathrm{id}\). The reverse of the lock is therefore the same reflection applied to the witness. The seat comes back in one step. Verification is that comparison read forward: the offered witness matches the image. Search, on a seated web, is the comparison read backward: the missing face is the image of the known face.
+
+Those two readings are one function. They are written as `close`, `open`, and `verify` in Kintsugi `rust/src/tori.rs`. The scale chain is that function repeated \(\lceil\log_\lambda R\rceil\) times. The logarithm is the chain of reflections, not a tree of assignments.
+
+The function does not split an arbitrary Boolean formula, and it does not refute SETH. It is the reverse of this lock, not a second engine beside it.
+
 ## What is closed
 
-The reverse is filed. The forward half is the square-root budget. The half-step in hand is the partner reflection. They share a shape: one comparison where a search would have branched. They are not the same function, and neither one is a universal solver.
+The reverse is the lock read backwards. The forward half in Alpöge’s chain is the square-root budget. The half-step in hand is the partner reflection. On a seated web the reverse of that reflection is the reflection, because it is an involution. That is the function. It is not a universal solver.
